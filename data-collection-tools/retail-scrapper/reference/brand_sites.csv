@@ -1,0 +1,149 @@
+ticker,brand,url,sitemap,product_pattern,currency,notes
+NKE,Nike,https://www.nike.com,,,USD,Product pages /t/<name>/<style code>
+NKE,Converse,https://www.converse.com,,,USD,
+LULU,lululemon,https://shop.lululemon.com,,,USD,Product pages end in /_/prod<number>
+CROX,Crocs,https://www.crocs.com,,,USD,
+DECK,HOKA,https://www.hoka.com,,,USD,
+DECK,UGG,https://www.ugg.com,,,USD,
+DECK,Teva,https://www.teva.com,,,USD,
+UAA,Under Armour,https://www.underarmour.com,,,USD,
+COLM,Columbia,https://www.columbia.com,,,USD,
+COLM,Sorel,https://www.sorel.com,,,USD,
+VFC,The North Face,https://www.thenorthface.com,,,USD,
+VFC,Vans,https://www.vans.com,,,USD,
+VFC,Timberland,https://www.timberland.com,,,USD,
+LEVI,Levi's,https://www.levi.com,,,USD,
+GAP,Old Navy,https://oldnavy.gap.com,,,USD,
+GAP,Gap,https://www.gap.com,,,USD,
+GAP,Banana Republic,https://bananarepublic.gap.com,,,USD,
+GAP,Athleta,https://athleta.gap.com,,,USD,
+ANF,Abercrombie & Fitch,https://www.abercrombie.com,,,USD,
+ANF,Hollister,https://www.hollisterco.com,,,USD,
+AEO,American Eagle,https://www.ae.com,,,USD,ae.com also sells Aerie
+URBN,Urban Outfitters,https://www.urbanoutfitters.com,,,USD,
+URBN,Anthropologie,https://www.anthropologie.com,,,USD,
+URBN,Free People,https://www.freepeople.com,,,USD,
+VSXY,Victoria's Secret,https://www.victoriassecret.com,,,USD,
+BBWI,Bath & Body Works,https://www.bathandbodyworks.com,,,USD,
+ONON,On Running,https://www.on.com,,,USD,Multi-country site: keep only /en-us/ pages if other countries show up
+BIRK,Birkenstock,https://www.birkenstock.com,,,USD,
+AS,Arc'teryx,https://arcteryx.com,,,USD,
+AS,Salomon,https://www.salomon.com,,,USD,
+AS,Wilson,https://www.wilson.com,,,USD,
+YETI,YETI,https://www.yeti.com,,,USD,
+COOK,Traeger,https://www.traeger.com,,,USD,
+SONO,Sonos,https://www.sonos.com,,,USD,
+LOGI,Logitech,https://www.logitech.com,,,USD,
+GRMN,Garmin,https://www.garmin.com,,,USD,
+ATZ.TO,Aritzia,https://www.aritzia.com,,,CAD,Canadian
+GOOS,Canada Goose,https://www.canadagoose.com,,,USD,
+GIL,Hanes,https://www.hanes.com,,,USD,
+WWW,Merrell,https://www.merrell.com,,,USD,
+WWW,Saucony,https://www.saucony.com,,,USD,
+SHOO,Steve Madden,https://www.stevemadden.com,,,USD,
+RL,Ralph Lauren,https://www.ralphlauren.com,,,USD,
+PVH,Calvin Klein,https://www.calvinklein.us,,,USD,
+PVH,Tommy Hilfiger,https://usa.tommy.com,,,USD,
+TPR,Coach,https://www.coach.com,,,USD,
+TPR,Kate Spade,https://www.katespade.com,,,USD,
+CPRI,Michael Kors,https://www.michaelkors.com,,,USD,
+KTB,Wrangler,https://www.wrangler.com,,,USD,
+KTB,Lee,https://www.lee.com,,,USD,
+WRBY,Warby Parker,https://www.warbyparker.com,,,USD,
+PTON,Peloton,https://www.onepeloton.com,,,USD,
+LOVE,Lovesac,https://www.lovesac.com,,,USD,
+WSM,Pottery Barn,https://www.potterybarn.com,,,USD,
+WSM,West Elm,https://www.westelm.com,,,USD,
+WSM,Williams Sonoma,https://www.williams-sonoma.com,,,USD,
+BBW,Build-A-Bear,https://www.buildabear.com,,,USD,
+VRA,Vera Bradley,https://verabradley.com,,,USD,
+CURV,Torrid,https://www.torrid.com,,,USD,
+PRPL,Purple,https://purple.com,,,USD,
+EL,Estée Lauder,https://www.esteelauder.com,,,USD,
+EL,Clinique,https://www.clinique.com,,,USD,
+EL,MAC,https://www.maccosmetics.com,,,USD,
+SN,Shark,https://www.sharkclean.com,,,USD,
+SN,Ninja,https://www.ninjakitchen.com,,,USD,
+HELE,OXO,https://www.oxo.com,,,USD,
+HELE,Hydro Flask,https://www.hydroflask.com,,,USD,
+HELE,Osprey,https://www.osprey.com,,,USD,
+ELF,e.l.f.,https://www.elfcosmetics.com,,,USD,
+CRI,Carter's,https://www.carters.com,,,USD,carters.com also sells OshKosh
+GPRO,GoPro,https://gopro.com,,,USD,
+CRSR,Corsair,https://www.corsair.com,,,USD,
+CRSR,Elgato,https://www.elgato.com,,,USD,
+TBCH,Turtle Beach,https://www.turtlebeach.com,,,USD,
+ARLO,Arlo,https://www.arlo.com,,,USD,
+NTGR,NETGEAR,https://www.netgear.com,,,USD,
+CRCT,Cricut,https://cricut.com,,,USD,
+HBB,Hamilton Beach,https://www.hamiltonbeach.com,,,USD,
+KDP,Keurig,https://www.keurig.com,,,USD,
+NWL,Yankee Candle,https://www.yankeecandle.com,,,USD,
+NWL,Coleman,https://www.coleman.com,,,USD,
+NWL,Graco,https://www.gracobaby.com,,,USD,
+ROKU,Roku,https://www.roku.com,,,USD,
+CHD,Waterpik,https://www.waterpik.com,,,USD,
+SWK,DeWalt,https://www.dewalt.com,,,USD,
+SWK,Craftsman,https://www.craftsman.com,,,USD,
+FBIN,Moen,https://www.moen.com,,,USD,
+MAS,Behr,https://www.behr.com,,,USD,
+MAS,Delta,https://www.deltafaucet.com,,,USD,
+JWEL.TO,Jamieson,https://www.jamiesonvitamins.com,,,CAD,Canadian
+DLTH,Duluth Trading,https://www.duluthtrading.com,,,USD,
+LE,Lands' End,https://www.landsend.com,,,USD,
+JILL,J.Jill,https://www.jjill.com,,,USD,
+OXM,Tommy Bahama,https://www.tommybahama.com,,,USD,
+OXM,Lilly Pulitzer,https://www.lillypulitzer.com,,,USD,
+SIG,Kay,https://www.kay.com,,,USD,
+SIG,Zales,https://www.zales.com,,,USD,
+SIG,Jared,https://www.jared.com,,,USD,
+SGI,Tempur-Pedic,https://www.tempurpedic.com,,,USD,
+SGI,Sealy,https://www.sealy.com,,,USD,
+LZB,La-Z-Boy,https://www.la-z-boy.com,,,USD,
+ETD,Ethan Allen,https://www.ethanallen.com,,,USD,
+ARHS,Arhaus,https://www.arhaus.com,,,USD,
+WHR,Whirlpool,https://www.whirlpool.com,,,USD,
+WHR,KitchenAid,https://www.kitchenaid.com,,,USD,
+WHR,Maytag,https://www.maytag.com,,,USD,
+GCO,Johnston & Murphy,https://www.johnstonmurphy.com,,,USD,
+RCKY,Rocky,https://www.rockyboots.com,,,USD,
+RCKY,XTRATUF,https://www.xtratuf.com,,,USD,
+FOSL,Fossil,https://www.fossil.com,,,USD,
+MOV,Movado,https://www.movado.com,,,USD,
+CLAR,Black Diamond,https://www.blackdiamondequipment.com,,,USD,
+PLCE,The Children's Place,https://www.childrensplace.com,,,USD,
+GIII,DKNY,https://www.dkny.com,,,USD,
+ODD,IL MAKIAGE,https://www.ilmakiage.com,,,USD,Not field-tested yet
+ODD,SpoiledChild,https://www.spoiledchild.com,,,USD,Not field-tested yet
+RVLV,Revolve,https://www.revolve.com,,,USD,Not field-tested yet
+LVLU,Lulus,https://www.lulus.com,,,USD,Not field-tested yet
+GROV,Grove Co.,https://www.grove.co,,,USD,Not field-tested yet
+BRLT,Brilliant Earth,https://www.brilliantearth.com,,,USD,Not field-tested yet
+FLWS,1-800-Flowers,https://www.1800flowers.com,,,USD,Not field-tested yet
+FLWS,Harry & David,https://www.harryanddavid.com,,,USD,Not field-tested yet
+BARK,BARK,https://www.bark.co,,,USD,Not field-tested yet
+FNKO,Funko,https://funko.com,,,USD,Not field-tested yet
+CAL,Naturalizer,https://www.naturalizer.com,,,USD,Not field-tested yet
+CAL,Sam Edelman,https://www.samedelman.com,,,USD,Not field-tested yet
+CAL,Famous Footwear,https://www.famousfootwear.com,,,USD,Not field-tested yet
+WEYS,Florsheim,https://www.florsheim.com,,,USD,Not field-tested yet
+WEYS,BOGS,https://www.bogsfootwear.com,,,USD,Not field-tested yet
+CALY,Callaway,https://www.callawaygolf.com,,,USD,Not field-tested yet
+CALY,TravisMathew,https://www.travismathew.com,,,USD,Not field-tested yet
+GOLF,Titleist,https://www.titleist.com,,,USD,Not field-tested yet
+GOLF,FootJoy,https://www.footjoy.com,,,USD,Not field-tested yet
+HLLY,Holley,https://www.holley.com,,,USD,Not field-tested yet
+GRGD.TO,Garage,https://www.garageclothing.com,,,CAD,Not field-tested yet
+GRGD.TO,Dynamite,https://www.dynamiteclothing.com,,,CAD,Not field-tested yet
+KITS.TO,KITS,https://www.kits.com,,,USD,Not field-tested yet
+W,Wayfair,https://www.wayfair.com,,,USD,Not field-tested yet
+ADDYY,adidas,https://www.adidas.com,,,USD,Not field-tested yet
+PUMSY,PUMA,https://us.puma.com,,,USD,Not field-tested yet
+FRCOY,UNIQLO,https://www.uniqlo.com,,,USD,Not field-tested yet
+ASCCY,ASICS,https://www.asics.com,,,USD,Not field-tested yet
+ESLOY,Ray-Ban,https://www.ray-ban.com,,,USD,Not field-tested yet
+ESLOY,Oakley,https://www.oakley.com,,,USD,Not field-tested yet
+LNVGY,Lenovo,https://www.lenovo.com,,,USD,Not field-tested yet
+OFRM,Once Upon a Farm,https://onceuponafarmorganics.com,,,USD,Not field-tested yet
+REF,Reformation,https://www.thereformation.com,,,USD,Not field-tested yet
+BOF,BranchOut,https://branchoutfood.com,,,USD,Not field-tested yet

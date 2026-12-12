@@ -1,0 +1,29 @@
+ticker,brand,url,currency,notes
+ELF,rhode,https://www.rhodeskin.com,USD,
+ELF,Naturium,https://naturium.com,USD,
+MLKMF,Milk Makeup,https://milkmakeup.com,USD,
+CHD,Hero Cosmetics,https://herocosmetics.us,USD,
+EPC,Billie,https://mybillie.com,USD,
+PG,Native,https://www.nativecos.com,USD,
+SMPL,OWYN,https://owynnutrition.com,USD,
+SMPL,Quest,https://www.questnutrition.com,USD,
+CELH,Alani Nu,https://www.alaninu.com,USD,
+HNST,Honest,https://www.honest.com,USD,
+KOSS,Koss,https://koss.com,USD,
+LSF,Laird Superfood,https://lairdsuperfood.com,USD,
+BRCC,Black Rifle Coffee,https://www.blackriflecoffee.com,USD,
+ZVIA,Zevia,https://www.zevia.com,USD,
+FIGS,FIGS,https://www.wearfigs.com,USD,
+SBDS,Solo Stove,https://www.solostove.com,USD,
+SBDS,Chubbies,https://www.chubbiesshorts.com,USD,
+CROX,HEYDUDE,https://www.heydude.com,USD,
+HAS,Hasbro,https://hasbropulse.com,USD,Hasbro Pulse fan store
+MAT,Mattel,https://creations.mattel.com,USD,Mattel Creations collector store
+COCO,Vita Coco,https://vitacoco.com,USD,
+COTY,Kylie Cosmetics,https://kyliecosmetics.com,USD,
+AKA,Princess Polly,https://us.princesspolly.com,USD,Added Nov 2026; if not a standard Shopify storefront the tool notes it and skips
+AKA,Petal & Pup,https://petalandpup.com,USD,Added Nov 2026; if not a standard Shopify storefront the tool notes it and skips
+AKA,Culture Kings,https://www.culturekings.com,USD,Added Nov 2026; if not a standard Shopify storefront the tool notes it and skips
+AKA,mnml,https://mnml.la,USD,Added Nov 2026; if not a standard Shopify storefront the tool notes it and skips
+DTEA.V,DAVIDsTEA,https://davidstea.com,CAD,Added Nov 2026; if not a standard Shopify storefront the tool notes it and skips
+OWLT,Owlet,https://owletcare.com,USD,Added Nov 2026; if not a standard Shopify storefront the tool notes it and skips

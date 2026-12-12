@@ -1,0 +1,4 @@
+# Optional extras (pip install -r requirements-optional.txt)
+gfw-api-python-client>=1.0   # Global Fishing Watch API client (Apache-2.0)      -> collectors/gfw_ports.py
+pyais>=2.6                   # AIS radio message decoder (MIT)                    -> collectors/ais_receiver.py
+aisdb>=1.7                   # AIS database + track tools (AGPL-3.0), Python 3.11/3.12 only -> collectors/aisdb_history.py

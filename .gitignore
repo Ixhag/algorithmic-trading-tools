@@ -1,0 +1,30 @@
+# Python environments and caches (rebuilt automatically by uv)
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+claude_desktop_config.json
+
+# Logs (can contain account activity)
+*.log
+
+# Collected data and reports (large, and specific to this PC). Only the empty data folder is kept.
+/data/*
+!/data/.gitkeep
+
+# Belt and braces for the data-collection tools (each also has its own .gitignore):
+# collected data, browser profiles and saved sign-ins never leave this PC.
+data-collection-tools/*/data/
+data-collection-tools/*/results/
+data-collection-tools/*/logs/
+profiles/
+*session*.json
+*cookies*
+*.sqlite

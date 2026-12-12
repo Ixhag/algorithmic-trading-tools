@@ -1,0 +1,271 @@
+# retail-scrapper configuration
+# Edit this file, then run:  run.bat all   (or schedule.bat to run automatically)
+
+# Personal details (the SEC contact name and email) live in the .env file, not here.
+
+schedule:
+  # The scheduled task wakes up daily but only collects every N days (7 = weekly).
+  # It always does a final collection before writing the month-end report.
+  # Lower this (e.g. 2) for more price/stock snapshots and fuller Amazon reviews.
+  # Backfill mode: 1 (daily) until ..\..\data\retail-scrapper\cache\pending_*.json are empty, then back to 7.
+  collect_every_days: 1
+
+universe:
+  # watchlist = only reference/watchlist.csv (fast; good for testing)
+  # consumer  = watchlist + SEC companies in consumer-products industries + Canadian consumer issuers
+  # all       = watchlist + EVERY company listed on NYSE/Nasdaq/NYSE American/Cboe (from SEC)
+  #             + EVERY TSX and TSX Venture issuer (from TMX's monthly list)
+  #             + any companies in reference/sedar_companies.csv (from your SEDAR+ scraper)
+  mode: watchlist
+  # In 'all' mode, skip industries that cannot have retail products (banks, REITs, mining,
+  # oil and gas, blank-check shells, funds). Set to false to screen literally everything.
+  skip_non_product_industries: true
+  # Re-download the SEC and TMX company lists if older than this many days
+  refresh_days: 30
+
+screening:
+  # Companies outside the watchlist are first searched on one store. If none of their
+  # products turn up, they are skipped for `recheck_days` before being tried again.
+  # The first screening of thousands of companies takes many hours; it resumes where it
+  # left off on the next run.
+  retailer: amazon
+  recheck_days: 90
+  # Cap on how many new companies get screened per run (0 = no cap), so a scheduled run
+  # finishes in reasonable time and the rest are picked up next run.
+  max_per_run: 400
+
+collection:
+  # Options: amazon, amazon_ca, walmart, target, canadian_tire, shoppers, bestbuy, bestbuy_ca,
+  #          sephora, sephora_ca, ulta, homedepot, lowes, chewy, costco,
+  #          shopify (brands' own Shopify stores, listed in reference/shopify_stores.csv)
+  #          brandsites (brands' own non-Shopify stores, listed in reference/brand_sites.csv)
+  # (bestbuy uses Best Buy's free official API: put BESTBUY_API_KEY in .env)
+  # lowes and chewy are not field-tested yet: run `run.bat diagnose lowes DeWalt` and
+  # `run.bat diagnose chewy Freshpet` before relying on them.
+  retailers: [amazon, walmart, target, canadian_tire, shoppers, bestbuy,
+              sephora, sephora_ca, ulta, homedepot, lowes, chewy, costco, shopify, brandsites]
+  # Collect from all stores at the same time (one worker per store). Each store is still
+  # paced by delay_seconds, so this is as polite as running them one after another.
+  parallel_stores: true
+  # Coverage: every product a store lists for each brand, and every review since the last
+  # collection. 0 = no limit (recommended: a sample of best-sellers would bias the averages).
+  max_products_per_brand: 0
+  max_search_pages: 0
+  max_reviews_per_product: 0
+  max_review_pages: 0
+  # The first time a product is read, go back this many days for reviews. 365 gives the
+  # report a 3-quarter baseline from the first run (it grows to 4 quarters by itself);
+  # 730 doubles the first backfill. After that, each read continues from the previous one.
+  history_days: 365
+  # History depth per store, for stores whose review feed is read 50-100 reviews per request
+  # (cheap to go deep). Three years lets the report compare reviews written this month with
+  # the same month a year ago from the very first run, for two years back. It only applies
+  # to a product's FIRST read; stores not listed use history_days.
+  store_history_days:
+    bestbuy: 1095
+    target: 1095
+    ulta: 1095
+    sephora: 1095
+    sephora_ca: 1095
+    canadian_tire: 1095
+    shoppers: 1095
+    shopify: 1095
+    brandsites: 1095
+  # Batch the re-reads of busy products: a product page (and its reviews) is read again only
+  # once its rating count has grown by this many, or after detail_max_wait_days if it grew by
+  # fewer. Amazon shows at most ~48 recent reviews however often it is read, so re-reading a
+  # product for one or two new ratings costs 2-7 page loads for nothing. The listing pages
+  # still record price, rating and count for every product every run.
+  detail_min_new:
+    amazon: 5
+    amazon_ca: 3
+  detail_max_wait_days: 7
+  # THE BIG TIME SAVER. Product pages (and review text) are read only for the products that
+  # together hold this share of a brand's ratings at a store, most-reviewed first, and at
+  # least detail_min_products per brand. A few products hold most of a brand's ratings and a
+  # long tail holds a handful each, yet each costs the same 1-8 page loads. The tail still
+  # gets price, rating, rating count and stock from the listing pages every run (the sales
+  # signal is complete); it only gives up review text and UPC. 1.0 = read every product's
+  # page, as before. Stores whose listings show no rating count (Canadian Tire, Shoppers,
+  # brand sites) are unaffected.
+  detail_coverage: 0.9
+  detail_min_products: 5
+  # Read reviews straight from the store's review feed (Bazaarvoice, PowerReviews, Target's)
+  # without opening the product page, once one product page has shown which feed the store
+  # uses: a few small data requests instead of a 5-6 second browser page per product. If the
+  # feed's answer isn't clearly about the product asked for, the page is opened as before.
+  reviews_via_feed: true
+  # Shelf first: each run first reads every brand's listing pages at every store (price,
+  # rating, review count, stock for every product - the sales signal), then spends the rest
+  # of the time on product pages and new reviews. Products not reached wait in a queue
+  # (data/cache/pending_<store>.json) and go first next run. false = one product at a time.
+  shelf_first: true
+  # Products whose review count hasn't changed are covered from the search page alone
+  # (price, rating, review count, stock). Their full page (UPC, Amazon rank) is re-read
+  # every this many days.
+  detail_refresh_days: 28
+  # Starting seconds between requests to the SAME store (stores run in parallel, so this
+  # doesn't add up across stores). Adaptive logic probes below this toward
+  # min_delay_seconds (0.5) and settles at each site's natural limit via the learned
+  # floor after any block. Lowered to 2s global starting delay since Camoufox + image
+  # faking makes most sites tolerate much faster rates than they used to.
+  delay_seconds: 2
+  # Per-store starting waits. Overrides for stores that need more generous starting
+  # points (Best Buy US is an API, Home Depot blocks after ~30 pages in 25 minutes).
+  store_delays:
+    bestbuy: 0.5
+    homedepot: 10
+    walmart: 3
+    lowes: 4
+    costco: 4
+    sephora: 2
+    sephora_ca: 2
+  # (store_min_delays intentionally empty: every site probes down to min_delay_seconds (0.5)
+  # and the learned floor catches each site's real limit on the first block.)
+  # Adaptive wait (like Scrapy's AutoThrottle): after each clean response the wait shortens
+  # by 20%, down to min_delay_seconds; after a block, 429/503 or timeout it doubles, up to
+  # max_delay_seconds. Three blocks in a row pause that store for 10 minutes.
+  # Learned floor: on the first block after a clean response, 115% of the delay that was
+  # active becomes a soft floor, so each site settles just slower than the rate that got
+  # blocked (blocked at 2.0 s -> 2.3 s); a block at that floor raises it another 15%. Later blocks in the same bad stretch don't
+  # raise it, and it wears off (1% per page) after 100 clean responses in a row.
+  # Only a page's final result counts: a plain request hitting a bot wall that the browser
+  # then gets past isn't a block. Stores walled 3 times that way go straight to the browser
+  # (plain HTTP retried every 100 pages).
+  adaptive_delay: true
+  # Low config floor so the adaptive logic can discover each site's real limit by probing
+  # faster speeds. The learned floor protects each site after its first block.
+  min_delay_seconds: 0.5
+  max_delay_seconds: 90
+  # Empty: every site probes down to the global min_delay_seconds (0.5) by default.
+  # Add a per-store entry here only if the learned floor isn't settling where you want it.
+  store_min_delays: {}
+  # robots.txt enforcement: both default OFF. The adaptive pacing + learned floor are
+  # the only rate control. Set either to true to re-enable:
+  #   respect_robots: refuse to fetch URLs the site's robots.txt Disallows
+  #   respect_crawl_delay: honor the site's Crawl-delay as a hard floor on pacing
+  respect_robots: false
+  respect_crawl_delay: false
+  # Target product pages: how many times to click "load more" for reviews (8 per click).
+  target_review_clicks: 40
+  # Brand-owned stores (brandsites, reference/brand_sites.csv): product pages read per site per
+  # run, never-read and oldest-read first. Big sites (nike.com) have 10,000+ pages, so a full
+  # pass takes several runs. 0 = every page every run.
+  brand_site_pages_per_run: 1500
+  # brandsites and shopify are many separate websites, each paced on its own: this many sites
+  # are read at the same time (1 = one site after another).
+  site_workers: 16
+  # Product pages of one store read side by side. The store's wait between requests still
+  # applies (shared by all lanes), so this doesn't send requests faster than the pacing
+  # allows: it lets one page download while the next waits its turn. 1 = one at a time.
+  store_lanes: 4
+  # If a plain request is blocked, retry the page in a real headless browser.
+  browser_fallback: true
+  # Browser engine for the fallback. 'camoufox' uses the patched Firefox with
+  # anti-detection hardening (fingerprint, canvas/WebGL noise, matched navigator
+  # properties). 'firefox' and 'chromium' use Playwright's bundled browsers (lighter
+  # but easier to detect). If Camoufox fails to launch, falls back to Playwright
+  # with the `browser` setting below.
+  engine: camoufox
+  # Camoufox only: simulate human-like cursor movement before interactions. Slightly
+  # slower but harder to detect. Set false if speed matters more than stealth.
+  humanize: true
+  # Image handling. When true (default): image requests are fulfilled with a tiny
+  # transparent GIF (43 bytes) instead of aborted — the server sees a real HTTP request
+  # go out and the browser's resource count matches a real visitor, so WAFs that count
+  # image loads can't tell. Fonts are aborted. 5-10x faster pages (product pages are
+  # 1-5 MB with real images, under 100 KB with fakes). ADAPTIVE: if a specific host
+  # still blocks us with the fake-image trick, that host is auto-promoted to real-image
+  # mode for the rest of the run (one-shot retry, logged as "faked-image fetch blocked;
+  # retrying with real images"). Set false here to force every site to load real images
+  # from the start.
+  block_images: true
+  # HTML-only browser reads. When the browser is only standing in for a plain request (the
+  # page's data is in its HTML: Walmart, JSON-LD product pages, ...), it requests the page and
+  # nothing else: no scripts, styles, images or ads, and returns as soon as the HTML arrives
+  # (~1 s instead of 5-6 s). Pages that need scripts (Target/Home Depot data, review buttons,
+  # Amazon reviews) always load in full. A site that refuses HTML-only reads 3 times gets full
+  # loads for the rest of the run.
+  lite_pages: true
+  # Fallback engine used when engine=camoufox fails to launch. firefox (lighter on
+  # memory) or chromium. Also the engine used when engine=firefox or engine=chromium.
+  browser: firefox
+  # Name of the scraper's own browser profile, kept in data/profiles/<name>. Camoufox uses
+  # <name>; the Playwright browsers use <name>-firefox and <name>-chromium. They're kept
+  # apart because Camoufox and Playwright ship different Firefox builds, and one can refuse
+  # or damage a profile the other last opened. Each has its own Amazon sign-in: run
+  # `run.bat amazon-login` again if the scraper ever falls back to Playwright for long.
+  # None of them touch the Firefox installed on this computer.
+  browser_profile: scrapping
+  # Most browser tabs open at once (one per store working in parallel). Each tab adds
+  # roughly 50-150 MB while a page loads.
+  # 13 stores now run at once and 9 of them use the browser, so more tabs avoid queueing.
+  browser_tabs: 16
+  # Set to false to watch the browser work (useful when debugging)
+  headless: true
+  # Stop starting new companies after this many hours (0 = no limit). Each run continues
+  # with the companies collected longest ago, so successive runs cycle through everyone.
+  # Backfill mode: 0 = no limit, so the first run keeps going until the backlog is done
+  # (it resumes where it stopped if interrupted). Set back to 10 after the backfill.
+  max_hours: 0
+
+report:
+  # Length of one period in the report. Quarters line up with earnings.
+  period: quarter          # quarter | month
+  # How many prior periods form the baseline for "abnormal" tone
+  baseline_periods: 4
+  # Minimum reviews in a period before a company's numbers are trusted
+  min_reviews: 30
+  # Flag a company when abnormal tone falls at or below this (tone runs -1 to +1)
+  tone_alert: -0.05
+  # Stores whose review lists are only a sample (Amazon shows ~48, Home Depot ~20): their
+  # reviews count for tone and stars but not for "reviews written per month".
+  velocity_exclude: [amazon, amazon_ca, homedepot]
+  # `run.bat edge` measures forward stock returns against this (a Yahoo Finance symbol).
+  benchmark: SPY
+  # Everything collected at a store also counts toward the retailer's own ticker in the
+  # monthly signal table and the edge report. It is a sample of the store (the watchlist's
+  # brands there), not the whole store. Remove a line to drop that retailer.
+  retailer_tickers:
+    ulta: ULTA
+    bestbuy: BBY
+    chewy: CHWY
+    target: TGT
+    walmart: WMT
+    homedepot: HD
+    lowes: LOW
+    costco: COST
+    amazon: AMZN
+
+backfill:
+  # `run.bat backfill`: past rating counts, prices and Amazon "bought" badges from the
+  # Wayback Machine, one archived copy per month, for each brand's most-reviewed products.
+  months: 24
+  top_products: 10
+
+prices:
+  # Daily stock prices for backtesting (run.bat prices; also part of `all` and the daily
+  # scheduled task). Stored in chart-data, one file per ticker, never merged or tidied away.
+  # US listings come from Alpaca's market-data service with the free keys in .env
+  # (ALPACA_API_KEY / ALPACA_SECRET_KEY; read-only, no trading). TSX, TSX Venture and OTC
+  # listings, and everything when no keys are set, come from Yahoo Finance.
+  # Every watchlist company is included, inactive ones too (their history up to delisting),
+  # plus these benchmarks and the retailers' own tickers from report.retailer_tickers.
+  start: "2016-01-04"
+  benchmarks: [SPY, IWM, XRT, XLP, XLY, XIC.TO]
+  # A ticker's whole history is downloaded again after a split, dividend or spin-off, and at
+  # least this often, so its adjusted prices always match one consistent set of adjustments.
+  full_refresh_days: 30
+  # 1-minute bars (same design as the gov-contracts-scrapper): every trading day from
+  # bars_start, 04:00 to 20:00 Eastern (extended hours), raw prices, for every US-listed
+  # ticker (Alpaca only; TSX/OTC have none). The current month first, then month by month
+  # backwards. The first download is a few hours at the free rate limit, so each run is
+  # time-boxed and picks up where the last one stopped.
+  minute_bars: true
+  bars_start: "2019-01-02"
+  max_minutes: 60             # per run inside `all` and the daily task
+  overnight_max_minutes: 360  # run.bat prices --overnight (schedule.bat prices: 00:30 to 06:30)
+  # ASK BEFORE RAISING: everything under chart-data must stay below this.
+  max_disk_gb: 200
+  requests_per_minute: 180
+  zstd_level_bars: 9

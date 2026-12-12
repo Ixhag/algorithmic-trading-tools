@@ -1,0 +1,12 @@
+{
+  "data_dir": "../../data",
+  "gov_contracts_project": "../../data-collection-tools/gov-contracts-scrapper",
+  "exclude": [],
+  "exclude_dirs": [],
+  "limits": {
+    "max_rows": 2000,
+    "query_timeout_seconds": 60,
+    "max_output_kb": 200,
+    "max_search_file_mb": 25
+  }
+}

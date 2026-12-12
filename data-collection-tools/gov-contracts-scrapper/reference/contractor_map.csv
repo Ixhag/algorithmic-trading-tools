@@ -1,0 +1,202 @@
+country,pattern,ticker,exchange,company,active_from,active_to,notes
+US,\bKratos\b,KTOS,,,,,
+US,\bAeroVironment\b,AVAV,,,,,
+US,\bMercury (Systems|Mission|Defense),MRCY,,,,,
+US,\bBigBear\b,BBAI,,,2021-12-07,,merger with GigCapital4 closed (SEC former names / Form 25); verified via SEC EDGAR 2026-12-04
+US,\bRed Cat|\bTeal Drones,RCAT,,,,,
+US,\bDucommun\b,DCO,,,,,
+US,\bVSE Corp,VSEC,,,,,
+US,\bV2X\b|\bVectrus\b|\bVertex Aerospace,VVX,,,2022-07,,"Vectrus traded as VEC before the 2022-07 merger; active_from is the listing month, from memory: verify"
+US,\bParsons (Government|Corp|Infrastructure|Transportation|Environment),PSN,,,2019-05,,IPO 2019-05 confirmed (SEC first filings); verified 2026-12-04
+US,\bAstronics\b,ATRO,,,,,
+US,\bCPI Aerostructures,CVU,,,,,
+US,\bAir Industries,AIRI,,,,,
+US,\bInnovative Solutions (and|&) Support,ISSC,,,,,ticker not in SEC's current list as of 2026-12-04 (delisted or renamed): confirm the last trading date and set active_to
+US,\bPark Aerospace,PKE,,,,,
+US,\bAMTEC\b|\bNational Presto,NPK,,,,,
+US,\bOptex Systems,OPXS,,,,,
+US,\bRedwire\b,RDW,,,2021-09-02,,merger with Genesis Park closed; verified via SEC EDGAR 2026-12-04
+US,\bRocket Lab,RKLB,,,2021-08-25,,merger with Vector Acquisition closed; verified via SEC EDGAR 2026-12-04
+US,\bIntuitive Machines,LUNR,,,2023-02-13,,merger with Inflection Point closed; verified via SEC EDGAR 2026-12-04
+US,\bPlanet Labs,PL,,,2021-12-08,,merger with dMY IV closed; verified via SEC EDGAR 2026-12-04
+US,\bBlackSky\b,BKSY,,,2021-09-10,,merger with Osprey closed; verified via SEC EDGAR 2026-12-04
+US,\bVirTra\b,VTSI,,,,,
+US,\bTAT Technologies|\bLimco\b,TATT,,,,,
+US,\bSypris\b,SYPR,,,,,
+US,\bUltralife\b,ULBI,,,,,
+US,\bFrequency Electronics,FEIM,,,,,
+US,\bKarman (Space|Missile|Holdings),KRMN,,,2025-02,,"narrowed from the build prompt's seed (name is also a common word/place); active_from is the listing month, from memory: verify"
+US,\bVoyager Technologies,VOYG,,,2025-06,,IPO 2025-06 confirmed; verified 2026-12-04
+US,\bAEVEX\b,AVEX,,,2026-04,,first trading month per Yahoo price history; verified 2026-12-04
+US,\bFirefly Aerospace,FLY,,,2025-08,,IPO 2025-08 confirmed; verified 2026-12-04
+US,\bGraham Corp|\bBarber-Nichols\b,GHM,,,,,
+US,\bMoog\b,MOG-A,,,,,
+US,\bLeonardo DRS|\bDRS (Network|Training|Laurel|Sustainment|Naval|Systems|Land|Daylight|RADA),DRS,,,2022-11-29,,combined with RADA and took over its DRS listing; before this date DRS prices are RADA Electronic Industries
+US,\bScience Applications International,SAIC,,,,,
+US,\bAmentum\b,AMTM,,,2024-09,,spin-off/merger listing 2024-09 confirmed (SEC: renamed from Amazon Holdco 2024-09-18); verified 2026-12-04
+US,\bGreat Lakes Dredge,GLDD,,,,,acquired in 2026; ticker not in SEC's current list as of 2026-12-04 (delisted or renamed): confirm the last trading date and set active_to
+US,\bOrion (Marine|Group),ORN,,,,,
+US,\bTutor Perini,TPC,,,,,
+US,\bGranite Construction,GVA,,,,,
+US,\bComtech (Telecommunications|Systems|EF Data|Mission|Satellite|PST|Xicom),CMTL,,,,,narrowed from the build prompt's seed (name is also a common word/place)
+US,\bGilat\b,GILT,,,,,
+US,\bIridium (Satellite|Communications|Government),IRDM,,,,,narrowed from the build prompt's seed (name is also a common word/place)
+US,\bViasat\b,VSAT,,,,,
+US,\bTelos Corp,TLS,,,,,
+US,"\bCastellum,? Inc",CTM,,,2022-10,,exchange listing month (NYSE American); verified 2026-12-04
+US,\bKopin\b,KOPN,,,,,
+US,\bAllient\b,ALNT,,,,,
+US,\bMistras\b,MG,,,,,
+US,\bDLH (Holdings|Solutions|Federal|LLC),DLHC,,,,,
+US,\bAmeresco\b,AMRC,,,,,
+US,\bCentrus\b,LEU,,,,,
+US,\bOshkosh\b,OSK,,,,,
+US,\bOcean Power Technologies,OPTT,,,,,
+US,\bUnusual Machines,UMAC,,,2024-02,,first trading month (IPO); verified 2026-12-04
+US,\bOndas\b|\bAmerican Robotics|\bAirobotics\b,ONDS,,,,,
+US,\bSafe Pro Group,SPAI,,,2024-08,,first trading month (IPO); verified 2026-12-04
+US,\bKBR\b|\bKellogg Brown,KBR,,,,,
+US,\bTetra Tech,TTEK,,,,,
+US,\bICF (Inc|Incorporated|International),ICFI,,,,,
+US,\bHexcel\b,HXL,,,,,
+US,\bWilldan\b,WLDN,,,,,
+US,\bBowman Consulting,BWMN,,,2021-05,2026-11-06,delisted: SEC Form 25 filed 2026-11-06; verified via SEC EDGAR 2026-12-04
+US,\bAAR (Corp|Government|Airlift|Mobility|Aircraft),AIR,,,,,
+US,\bOlin (Winchester|Corp),OLN,,,,,
+US,\bLightPath\b,LPTH,,,,,
+US,\bCoda Octopus,CODA,,,,,
+US,\bSpire Global,SPIR,,,2021-08-17,,merger with NavSight closed; verified via SEC EDGAR 2026-12-04
+US,\bSidus Space,SIDU,,,2021-12,,IPO 2021-12 confirmed; verified 2026-12-04
+US,\bEmergent (BioSolutions|Biodefense|Product),EBS,,,,,
+US,\bSIGA Technologies,SIGA,,,,,
+US,\bOklo\b,OKLO,,,2024-05-09,,merger with AltC closed; verified via SEC EDGAR 2026-12-04
+US,\bC3\.ai\b|\bC3 AI,AI,,,2020-12,,IPO 2020-12 confirmed; verified 2026-12-04
+US,\bSoundHound\b,SOUN,,,2022-04-28,,merger with Archimedes closed; verified via SEC EDGAR 2026-12-04
+US,\bArcher Aviation,ACHR,,,2021-09-17,,merger with Atlas Crest closed; verified via SEC EDGAR 2026-12-04
+US,\bSatellogic\b,SATL,,,2022-01,,listing 2022-01 confirmed; verified 2026-12-04
+US,\bNauticus\b,KITT,,,2022-09-12,,merger with CleanTech Acquisition closed; verified via SEC EDGAR 2026-12-04
+US,\bGenasys\b,GNSS,,,,,
+US,\bBristow\b,VTOL,,,,,
+US,\bMatson (Navigation|Inc|Logistics),MATX,,,,,narrowed from the build prompt's seed (name is also a common word/place)
+US,\bTidewater (Inc|Marine|Offshore),TDW,,,,,narrowed from the build prompt's seed (name is also a common word/place)
+US,\bPrimoris\b,PRIM,,,,,narrowed from the build prompt's seed (name is also a common word/place)
+US,\bLimbach\b,LMB,,,,,
+US,\bFluor\b,FLR,,,,,
+US,\bMontrose Environmental,MEG,,,,,ticker not in SEC's current list as of 2026-12-04 (delisted or renamed): confirm the last trading date and set active_to
+US,\bPerma-Fix\b,PESI,,,,,
+US,\bUnisys\b,UIS,,,,,
+US,\bMaximus (Inc|Federal|Health|US Services),MMS,,,,,narrowed from the build prompt's seed (name is also a common word/place)
+US,\bCSPi\b|\bCSP Inc,CSPI,,,,,
+US,\bWidePoint\b,WYY,,,,,
+US,\bVuzix\b,VUZI,,,,,
+US,\bAstrotech\b,ASTC,,,,,
+US,\bSIFCO\b,SIF,,,,,
+US,\bConduent\b,CNDT,,,,,
+US,\bHuntington[- ]Ingalls|\bNewport News Shipbuilding|\bIngalls Shipbuilding,HII,,,,,
+US,\bBWX\b|\bNuclear Fuel Services,BWXT,,,,,
+US,\bCACI\b,CACI,,,,,
+US,\bBooze? Allen,BAH,,,,,"also matches the common misspelling ""Booze Allen"""
+US,\bSterling (Construction|Infrastructure),STRL,,,,,
+US,"\bSturm, Ruger",RGR,,,,,
+US,\bESCO Technologies|\bUltra Maritime|\bUndersea Sensor Systems|\bDoble Engineering,ESE,,,,,
+US,\bAerSale\b,ASLE,,,2020-12-22,,merger with Monocle closed; verified via SEC EDGAR 2026-12-04
+US,\bFederal Signal,FSS,,,,,
+US,\bEspey\b,ESP,,,,,
+US,\bInternational Seaways|\bSeaways Shipping,INSW,,,,,
+US,\bNuScale\b,SMR,,,2022-05-03,,merger with Spring Valley closed; verified via SEC EDGAR 2026-12-04
+US,\bNANO Nuclear,NNE,,,2024-05,,IPO 2024-05 confirmed; verified 2026-12-04
+US,\bEnerSys\b,ENS,,,,,
+US,\bAmerican Superconductor,AMSC,,,,,
+US,\bGlobalstar\b,GSAT,,,,,
+US,\bKVH Industries,KVHI,,,,,
+US,\bDynavax\b,DVAX,,,,2026-02-10,delisted: SEC Form 25 filed 2026-02-10; verified via SEC EDGAR 2026-12-04
+US,\bTonix\b,TNXP,,,,,
+US,\bGeoVax\b,GOVX,,,,,
+US,\bOwens (&|and) Minor,OMI,,,,,ticker not in SEC's current list as of 2026-12-04 (delisted or renamed): confirm the last trading date and set active_to
+US,\bHenry Schein,HSIC,,,,,
+US,\bWorld Fuel|\bWorld Kinect,WKC,,,,,
+US,\bPar Hawaii|\bPar Pacific,PARR,,,,,
+US,\bCalumet (Specialty|Montana|Shreveport|Refining|Inc|Lubricants),CLMT,,,,,narrowed from the build prompt's seed (name is also a common word/place)
+US,\bHF Sinclair|\bHollyFrontier\b,DINO,,,,,
+US,\bSunoco (LP|Inc|LLC|Logistics),SUN,,,,,narrowed from the build prompt's seed (name is also a common word/place)
+US,\bRocky Brands,RCKY,,,,,
+US,\bWolverine World Wide,WWW,,,,,
+US,\bSuperior Group of Companies|\bSuperior Uniform,SGC,,,,,
+US,\bDXC Technology,DXC,,,,,
+US,\bASGN\b|\bECS Federal,ASGN,,,,,ticker not in SEC's current list as of 2026-12-04 (delisted or renamed): confirm the last trading date and set active_to
+US,\bePlus\b,PLUS,,,,,
+US,\bArrow Electronics,ARW,,,,,
+US,\bPC Connection|\bConnection Public Sector,CNXN,,,,,
+US,\bMatrix Service,MTRX,,,,,
+US,\bTTM Technologies,TTMI,,,,,
+US,\bSanmina\b,SANM,,,,,
+US,\bBenchmark Electronics,BHE,,,,,
+US,\bPlexus\b,PLXS,,,,,
+US,\bKimball Electronics,KE,,,,,
+US,\bOSI Systems|\bRapiscan\b|\bAmerican Science (and|&) Engineering,OSIS,,,,,
+US,\bCAE (USA|Inc|Defense),CAE,,,,,
+US,\bAllison Transmission,ALSN,,,,,
+US,\bLoar\b,LOAR,,,2024-04,,IPO 2024-04 confirmed (SEC: converted from LLC 2024-04-17); verified 2026-12-04
+US,\bDraganfly\b,DPRO,,,2021-07,,Nasdaq listing month; verified 2026-12-04
+US,\bPalladyne\b,PDYN,,,2021-09-24,,merger with Rotor Acquisition (as Sarcos) closed; verified via SEC EDGAR 2026-12-04
+US,\bAIRO Group,AIRO,,,2025-06,,IPO 2025-06 confirmed; verified 2026-12-04
+US,\bABM (Industries|Government|Facility),ABM,,,,,
+US,\bAramark\b,ARMK,,,,,
+US,\bNovavax\b,NVAX,,,,,
+US,\bPlug Power,PLUG,,,,,
+US,\bCurtiss-Wright\b,CW,,,,,
+US,\bWoodward\b,WWD,,,,,
+US,\bSmith (&|and) Wesson,SWBI,,,,,
+US,\bVista Outdoor|\bFederal Cartridge,VSTO,,,,2024-11-27,delisted: SEC Form 25 filed 2024-11-27; verified via SEC EDGAR 2026-12-04
+US,\bManTech\b,MANT,,,,2022-09-14,delisted: SEC Form 25 filed 2022-09-14; verified via SEC EDGAR 2026-12-04
+US,\bAerojet Rocketdyne,AJRD,,,,2023-07,acquired by L3Harris (2023-07); ticker not in SEC's current list as of 2026-12-04 (delisted or renamed): confirm the last trading date and set active_to
+US,\bMaxar\b|\bDigitalGlobe\b,MAXR,,,,2023-05-03,delisted: SEC Form 25 filed 2023-05-03; verified via SEC EDGAR 2026-12-04
+US,\bKaman\b,KAMN,,,,2024-04-19,delisted: SEC Form 25 filed 2024-04-19; verified via SEC EDGAR 2026-12-04
+US,\bAtlas Air,AAWW,,,,2023-03-17,delisted: SEC Form 25 filed 2023-03-17; verified via SEC EDGAR 2026-12-04
+US,\bPAE (Government|Aviation|National|Shared|Applied)|\bPacific Architects,PAE,,,,2022-02-15,delisted: SEC Form 25 filed 2022-02-15; verified via SEC EDGAR 2026-12-04
+US,\bAir Transport Services|\bABX Air|\bAir Transport International,ATSG,,,,2025-04-11,delisted: SEC Form 25 filed 2025-04-11; verified via SEC EDGAR 2026-12-04
+US,\bNavistar\b,NAV,,,,2021-07-01,delisted: SEC Form 25 filed 2021-07-01; verified via SEC EDGAR 2026-12-04
+US,\bTriumph (Aerostructures|Group|Actuation|Engine|Thermal|Gear|Integrated|Controls),TGI,,,,2025-07-25,delisted: SEC Form 25 filed 2025-07-25; verified via SEC EDGAR 2026-12-04
+US,\bSpirit AeroSystems,SPR,,,,2025-12,acquired by Boeing; ticker not in SEC's current list as of 2026-12-04 (delisted or renamed): confirm the last trading date and set active_to
+US,\bNV5\b,NVEE,,,,2025-08-04,delisted: SEC Form 25 filed 2025-08-04; verified via SEC EDGAR 2026-12-04
+US,\bSpartanNash\b,SPTN,,,,2025-09-22,delisted: SEC Form 25 filed 2025-09-22; verified via SEC EDGAR 2026-12-04
+CA,\bCalian\b,CGY,TSX,,,,"TSX/TSXV only: awards collected, no prices yet; verify ticker"
+CA,\bMDA (Space|Ltd),MDA,TSX,,,,"TSX/TSXV only: awards collected, no prices yet; verify ticker"
+CA,\bWSP\b,WSP,TSX,,,,"TSX/TSXV only: awards collected, no prices yet; verify ticker"
+CA,\bAtkinsR[ée]alis|\bSNC-Lavalin\b,ATRL,TSX,,,,"TSX/TSXV only: awards collected, no prices yet; verify ticker"
+CA,\bBombardier\b,BBD.B,TSX,,,,"TSX/TSXV only: awards collected, no prices yet; verify ticker"
+CA,\bMagellan Aerospace,MAL,TSX,,,,"TSX/TSXV only: awards collected, no prices yet; verify ticker"
+CA,\bH[ée]roux-Devtek,HRX,TSX,,,2025-02,taken private in early 2025: verify the exact date
+CA,\bKraken Robotics,PNG,TSXV,,,,"TSX/TSXV only: awards collected, no prices yet; verify ticker"
+CA,\bVolatus Aerospace,FLT,TSXV,,,,"TSX/TSXV only: awards collected, no prices yet; verify ticker"
+CA,\bNFI Group|\bNew Flyer,NFI,TSX,,,,"TSX/TSXV only: awards collected, no prices yet; verify ticker"
+CA,\bBird Construction,BDT,TSX,,,,"TSX/TSXV only: awards collected, no prices yet; verify ticker"
+CA,\bAecon\b,ARE,TSX,,,,"TSX/TSXV only: awards collected, no prices yet; verify ticker"
+CA,\bToromont\b,TIH,TSX,,,,"TSX/TSXV only: awards collected, no prices yet; verify ticker"
+CA,\bFinning\b,FTT,TSX,,,,"TSX/TSXV only: awards collected, no prices yet; verify ticker"
+CA,\bDescartes\b,DSG,TSX,,,,"TSX/TSXV only: awards collected, no prices yet; verify ticker"
+CA,\bCAE\b,CAE,,,,,cross-listed in the U.S.: prices via Alpaca with the U.S. ticker; verify
+CA,\bCGI (Information Systems|Inc),GIB,,,,,cross-listed in the U.S.: prices via Alpaca with the U.S. ticker; verify
+CA,\bStantec\b,STN,,,,,cross-listed in the U.S.: prices via Alpaca with the U.S. ticker; verify
+CA,\bTelus\b,TU,,,,,cross-listed in the U.S.: prices via Alpaca with the U.S. ticker; verify
+CA,\bBCE\b|\bBell Canada,BCE,,,,,cross-listed in the U.S.: prices via Alpaca with the U.S. ticker; verify
+CA,\bRogers Communications,RCI,,,,,cross-listed in the U.S.: prices via Alpaca with the U.S. ticker; verify
+CA,\bThomson Reuters,TRI,,,,,cross-listed in the U.S.: prices via Alpaca with the U.S. ticker; verify
+CA,\bOpen Text|\bOpenText\b,OTEX,,,,,cross-listed in the U.S.: prices via Alpaca with the U.S. ticker; verify
+CA,\bColliers\b,CIGI,,,,,cross-listed in the U.S.: prices via Alpaca with the U.S. ticker; verify
+CA,\bDraganfly\b,DPRO,,,,,cross-listed in the U.S.: prices via Alpaca with the U.S. ticker; verify
+CA,\bLockheed Martin Canada,LMT,,,,,U.S. parent of a Canadian subsidiary
+CA,\bGeneral Dynamics (Land Systems|Mission Systems)[- ]+Canada,GD,,,,,U.S. parent of a Canadian subsidiary
+CA,\bL3 ?Harris.*Canada,LHX,,,,,U.S. parent of a Canadian subsidiary
+CA,\bRaytheon Canada,RTX,,,,,U.S. parent of a Canadian subsidiary
+CA,\bIBM Canada,IBM,,,,,U.S. parent of a Canadian subsidiary
+CA,\bAccenture\b,ACN,,,,,U.S. parent of a Canadian subsidiary
+CA,\bMicrosoft Canada,MSFT,,,,,U.S. parent of a Canadian subsidiary
+CA,\bAmazon Web Services Canada,AMZN,,,,,U.S. parent of a Canadian subsidiary
+CA,\bDell (Canada|Technologies),DELL,,,,,U.S. parent of a Canadian subsidiary
+US,\bVectrus\b,VEC,,,,2022-07,Vectrus before it became V2X (VVX) in 2022-07: verify the exact date
+US,\bJacobs (Government|Technology|Field) Services,AMTM,,,2024-09-27,,Jacobs' government services business went to Amentum on 2024-09-27: verify these award names belong to Amentum; added 2026-12-04: large unmatched war.gov awardee (Dec 2024-Dec 2026 lists)
+US,\bCleveland-Cliffs,CLF,,,,,added 2026-12-04: large unmatched war.gov awardee (Dec 2024-Dec 2026 lists)
+US,\bMetallus\b|\bTimkenSteel,MTUS,,,,,TimkenSteel (TMST) renamed Metallus (MTUS) 2024-02; added 2026-12-04: large unmatched war.gov awardee (Dec 2024-Dec 2026 lists)
+US,\bPegasystems,PEGA,,,,,added 2026-12-04: large unmatched war.gov awardee (Dec 2024-Dec 2026 lists)
+US,\bInmarsat Government,VSAT,,,2023-05-30,,Viasat completed the Inmarsat acquisition 2023-05-30; added 2026-12-04: large unmatched war.gov awardee (Dec 2024-Dec 2026 lists)

@@ -1,0 +1,221 @@
+ticker,exchange,company,country,brands,active,notes
+HOUR,NASDAQ,Hour Loop,US,amazon-seller:SELLER_ID_HERE,no,~99% of revenue on Amazon (FY2025). Resells other brands: replace SELLER_ID_HERE with its Amazon seller ID and set active to yes (see README)
+PTRN,NASDAQ,Pattern Group,US,amazon-seller:SELLER_ID_HERE,no,~93% of revenue on Amazon (FY2025). Sells partner brands: replace SELLER_ID_HERE with its Amazon seller ID and set active to yes (see README)
+MSN,NYSE American,Emerson Radio,US,Emerson,yes,Amazon 42% of net revenues (FY ended Mar 2026)
+CRSR,NASDAQ,Corsair Gaming,US,Corsair|Elgato|SCUF,yes,Amazon 27.4% of net revenue (FY2025)
+HBB,NYSE,Hamilton Beach Brands,US,Hamilton Beach|Proctor Silex,yes,Amazon ~24% of revenue (FY2024)
+SN,NYSE,SharkNinja,US,Shark|Ninja,yes,Largest customer 23.8% of net sales (FY2025; likely Amazon)
+KOSS,NASDAQ,Koss,US,Koss,yes,Sales via Amazon over 19% (FY2025)
+NWL,NASDAQ,Newell Brands,US,Rubbermaid|Sharpie|Yankee Candle|Coleman|Graco|Oster|Mr. Coffee|Crock-Pot|Paper Mate,yes,Amazon 17% and Walmart 13% of net sales (2025)
+CRWS,NASDAQ,Crown Crafts,US,Crown Crafts|Sassy,yes,Amazon 14% of gross sales (quarter ended Jun 2026)
+LCUT,NASDAQ,Lifetime Brands,US,Farberware|Mikasa|Taylor,yes,Amazon 12% and Costco 11% of net sales (2025)
+ELF,NYSE,e.l.f. Beauty,US,e.l.f.|Naturium|rhode,yes,"Target 18%, Walmart 13%, Amazon 11%, Sephora 10% of net sales (FY ended Mar 2026)"
+PBH,NYSE,Prestige Consumer Healthcare,US,Clear Eyes|Dramamine|Monistat|Summer's Eve|Compound W|Luden's|Nix|Fleet|BC|Goody's|Boudreaux's|TheraTears|Hydralyte|DenTek|Chloraseptic,yes,Walmart ~20% of revenue (FY2026); Walmart and Amazon its only 10%+ customers
+OLPX,NASDAQ,Olaplex,US,Olaplex,no,Acquired by Henkel (deal closed Jul 7 2026); no longer trades. Was: one customer 18% of net sales (FY2025)
+COTY,NYSE,Coty,US,CoverGirl|Rimmel|Sally Hansen|Max Factor|Kylie Cosmetics|philosophy|Bourjois,yes,Mass beauty brands sold heavily on Amazon and at drugstores; Amazon % not disclosed
+EL,NYSE,Estée Lauder Companies,US,Estée Lauder|Clinique|MAC|The Ordinary|La Mer|Too Faced|Bobbi Brown|Aveda|Origins|Smashbox|Dr. Jart+|Jo Malone London|Bumble and bumble,yes,Prestige beauty; Amazon Premium Beauty store; % not disclosed
+EPC,NYSE,Edgewell Personal Care,US,Schick|Banana Boat|Hawaiian Tropic|Billie|Cremo|Wet Ones|Edge|Skintimate|Bulldog,yes,Walmart 17.4% of net sales (FY2025); Target also a large customer
+CHD,NYSE,Church & Dwight,US,Arm & Hammer|OxiClean|TheraBreath|Batiste|Hero Cosmetics|Mighty Patch|Waterpik|Orajel|Zicam|Trojan|First Response|Nair|Spinbrush,yes,Walmart 23% of net sales (2025)
+BRBR,NYSE,BellRing Brands,US,Premier Protein|Dymatize,yes,Walmart + Costco + Amazon 74% of net sales combined (FY2025)
+KMB,NASDAQ,Kimberly-Clark,US,Huggies|Kleenex|Cottonelle|Scott|Kotex|Depend|Poise|Pull-Ups|Neutrogena|Aveeno|Listerine|Tylenol|Band-Aid|Johnson's|Zyrtec|Nicorette|Motrin|Benadryl,yes,Walmart 16% of net sales (2025). Bought Kenvue (closed Nov 2 2026): Kenvue brands included
+JWEL.TO,TSX,Jamieson Wellness,CA,Jamieson|Progressive|Youtheory,yes,Canadian vitamins; big at Shoppers Drug Mart
+MAT,NASDAQ,Mattel,US,Barbie|Hot Wheels|Fisher-Price|Mattel,yes,"Walmart, Target and Amazon are its three largest customers (2025); Amazon ~10% (FY2025)"
+TBCH,NASDAQ,Turtle Beach,US,Turtle Beach|PDP,yes,Amazon one of three largest customers (FY2025); exact % not found
+ARLO,NYSE,Arlo Technologies,US,Arlo,yes,Amazon a 10%+ customer in the FY2022 10-K; recent share not checked
+GPRO,NASDAQ,GoPro,US,GoPro,yes,Amazon 11-12% in 2015-16 (last disclosed); company in a sale process (Aug 2026)
+NTGR,NASDAQ,Netgear,US,NETGEAR|Orbi|Nighthawk,yes,Amazon and Best Buy named as key customers; % not found
+ACCO,NYSE,ACCO Brands,US,Kensington|PowerA|Five Star|Swingline|AT-A-GLANCE,yes,Kensington mice and PowerA controllers; Amazon % not found
+CRCT,NASDAQ,Cricut,US,Cricut,yes,Amazon named among key retail partners; % not found
+SONO,NASDAQ,Sonos,US,Sonos,yes,Best Buy ~14% of revenue (secondary source; 16% in FY2019)
+LOGI,NASDAQ,Logitech,US,Logitech|Logitech G|Ultimate Ears,yes,Mice and keyboards; Amazon share not disclosed; high review volume
+CROX,NASDAQ,Crocs,US,Crocs|HEYDUDE,yes,Amazon share not disclosed; high review volume
+HAS,NASDAQ,Hasbro,US,Hasbro|Nerf|Play-Doh|Monopoly,yes,Amazon 11% and Walmart 9% of net revenues (2025)
+YETI,NYSE,YETI Holdings,US,YETI,yes,Amazon under 10% (inside DTC channel)
+HELE,NASDAQ,Helen of Troy,US,OXO|Hydro Flask|Osprey,yes,Amazon 20% and Walmart 13% of net sales (FY2026); Target 12%
+GOOS,NYSE,Canada Goose,CA,Canada Goose,yes,Also TSX: GOOS
+TOY.TO,TSX,Spin Master,CA,Spin Master|PAW Patrol|Hatchimals|Rubik's,yes,TSX-listed toy maker
+GIL,NYSE,Gildan Activewear,CA,Gildan|Comfort Colors|Hanes|Bali|Maidenform,yes,Also TSX: GIL. Bought Hanesbrands (2025): Hanes brands added; hanes.com collected by brandsites
+FRPT,NASDAQ,Freshpet,US,Freshpet,yes,Walmart 24.5% of net sales (2024); Costco also 10%+
+CENT,NASDAQ,Central Garden & Pet,US,Nylabone|Kaytee|Aqueon|Pennington|Amdro|Four Paws|Cadet|Zilla,yes,"Walmart 17% (FY2025); Home Depot also 10%+; Amazon, Petco, Kroger significant"
+KTB,NYSE,Kontoor Brands,US,Wrangler|Lee|Helly Hansen,yes,Walmart a major customer (heavy mass-channel exposure); % to be checked
+JBSS,NASDAQ,John B. Sanfilippo & Son,US,Fisher|Orchard Valley Harvest|Squirrel Brand|Southern Style Nuts,yes,Walmart 40% of net sales (FY2025); Target 11%
+PG,NYSE,Procter & Gamble,US,Tide|Pampers|Gillette|Olay|Pantene|Crest|Oral-B|Head & Shoulders|Charmin|Bounty|Dawn|Febreze|Downy|Always|Old Spice|Secret|Native|Vicks|Metamucil|Swiffer,yes,Walmart ~16% of net sales (FY2026); top ten customers ~43%
+KHC,NYSE,Kraft Heinz,US,Heinz|Kraft|Oscar Mayer|Philadelphia|Lunchables|Jell-O|Kool-Aid|Capri Sun|Maxwell House|Velveeta,yes,Walmart 21% of net sales (2025); company split paused Feb 2026
+CAG,NYSE,Conagra Brands,US,Birds Eye|Healthy Choice|Marie Callender's|Slim Jim|Duncan Hines|Orville Redenbacher's|Hunt's|Banquet|Vlasic|Reddi-wip,yes,Walmart 29% of net sales (FY2026)
+CALM,NASDAQ,Cal-Maine Foods,US,Egg-Land's Best|Land O Lakes|Farmhouse|4-Grain|Sunups,yes,Walmart incl. Sam's 30.0% of net sales (FY2026)
+SJM,NYSE,J.M. Smucker,US,Smucker's|Jif|Uncrustables|Folgers|Café Bustelo|Milk-Bone|Meow Mix|Hostess|Pup-Peroni,yes,Walmart incl. Sam's 34% of net sales (FY2026)
+CLX,NYSE,Clorox,US,Clorox|Kingsford|Glad|Hidden Valley|Burt's Bees|Brita|Fresh Step|Pine-Sol|Liquid-Plumr|Scoop Away,yes,Walmart ~27% of net sales (FY2025)
+GIS,NYSE,General Mills,US,Cheerios|Nature Valley|Pillsbury|Betty Crocker|Blue Buffalo|Old El Paso|Totino's|Annie's|Progresso|Lucky Charms|Fiber One,yes,Walmart 22% of net sales (FY2026)
+CPB,NASDAQ,The Campbell's Company,US,Campbell's|Goldfish|Pepperidge Farm|Prego|Pace|Rao's|Snyder's of Hanover|Cape Cod|Kettle Brand|Swanson|V8,yes,Walmart ~22% of net sales (FY2026)
+FLO,NYSE,Flowers Foods,US,Nature's Own|Dave's Killer Bread|Wonder|Canyon Bakehouse|Simple Mills|Tastykake,yes,Walmart/Sam's 21.5% of sales (FY2025); top 10 customers 57.7%
+POST,NYSE,Post Holdings,US,Honey Bunches of Oats|Pebbles|Malt-O-Meal|Grape-Nuts|Peter Pan|Bob Evans|Nutro|Rachael Ray Nutrish|9Lives|Kibbles 'n Bits,yes,Walmart 17.4% of net sales (FY2025)
+REYN,NASDAQ,Reynolds Consumer Products,US,Reynolds Wrap|Hefty|Reynolds Kitchens,yes,Walmart 31% of net revenue (2024) plus Sam's Club 17%
+ENR,NYSE,Energizer Holdings,US,Energizer|Rayovac|Eveready|Armor All|STP,yes,Walmart 12.8% of net sales (FY2025)
+HSY,NYSE,Hershey,US,Hershey's|Reese's|Kit Kat|Jolly Rancher|Twizzlers|Ice Breakers|SkinnyPop|Dot's Pretzels|Pirate's Booty|LesserEvil,yes,McLane (Walmart's distributor) 27% of net sales (2025)
+SPB,NYSE,Spectrum Brands,US,Spectracide|Hot Shot|Tetra|Nature's Miracle|Dingo|Remington|George Foreman,yes,"Home Depot + Lowe's + Walmart 64% of Home & Garden; Amazon + Walmart 42% of Home & Personal Care, 34% of Pet (FY2025); Walmart 15% company-wide (2017, last stated)"
+JAKK,NASDAQ,JAKKS Pacific,US,JAKKS Pacific|Disguise,yes,Target + Walmart 55.7% of sales (Q3 2026)
+HNST,NASDAQ,The Honest Company,US,Honest,yes,"Amazon 39%, Target 28%, Walmart 8% of revenue (2025)"
+CRI,NYSE,Carter's,US,Carter's|OshKosh B'gosh|Skip Hop|Child of Mine|Just One You|Simple Joys|Little Planet,yes,"Two largest wholesale customers 11.0% and 10.3% of net sales (2025); makes Walmart, Target and Amazon exclusive brands"
+CELH,NASDAQ,Celsius Holdings,US,Celsius|Alani Nu|Rockstar,yes,Costco 10.8% of revenue (FY2025); Pepsi distribution 43.2%
+COCO,NASDAQ,The Vita Coco Company,US,Vita Coco|Runa|Ever & Ever,yes,"Costco ~25% of net sales (secondary source, 2025); Walmart also large"
+SMG,NYSE,Scotts Miracle-Gro,US,Scotts|Miracle-Gro|Ortho|Turf Builder|Tomcat,yes,Home Depot + Lowe's 52% of net sales (FY2025)
+MAS,NYSE,Masco,US,Behr|Delta|Peerless|Hansgrohe|Liberty,yes,"Home Depot $2.9B of net sales (2025, ~37%)"
+FBIN,NYSE,Fortune Brands Innovations,US,Moen|Master Lock|Therma-Tru|Fiberon|Yale|August,yes,Lowe's 11% and Home Depot 11% of net sales (2025)
+SWK,NYSE,Stanley Black & Decker,US,DeWalt|Craftsman|Black+Decker|Stanley|Irwin|Porter-Cable,yes,Home Depot 15% and Lowe's 12% of net sales (2025)
+UFPI,NASDAQ,UFP Industries,US,Deckorators|ProWood,yes,"Home Depot 17% and Lowe's 11% of net sales (2025); lumber, few product reviews"
+ROKU,NASDAQ,Roku,US,Roku,yes,Amazon + Best Buy + Target + Walmart 81% of Devices revenue (2025); devices are a minority of total revenue
+DII.B.TO,TSX,Dorel Industries,CA,Safety 1st|Maxi-Cosi|Cosco|DHP|Dorel Living,yes,Canadian; Walmart and Amazon key customers (% not disclosed)
+BRID,NASDAQ,Bridgford Foods,US,Bridgford,yes,Walmart 33.5% of net sales (FY2025)
+BGS,NYSE,B&G Foods,US,B&G|Ortega|Crisco|Cream of Wheat|Dash|Green Giant|Le Sueur|Polaner|Maple Grove Farms|Clabber Girl,yes,Walmart 31% of net sales (2025)
+SMPL,NASDAQ,Simply Good Foods,US,Quest|Atkins|OWYN,yes,Walmart 31% and Amazon 18% of net sales (FY2025)
+KDP,NASDAQ,Keurig Dr Pepper,US,Keurig|Dr Pepper|Canada Dry|Snapple|Mott's|Green Mountain Coffee Roasters|7UP|A&W|Peet's,yes,"Walmart 16% of net sales (2025); JDE Peet's acquired Apr 2026, split planned"
+HRL,NYSE,Hormel Foods,US,Spam|Skippy|Planters|Jennie-O|Hormel|Applegate|Justin's|Wholly Guacamole,yes,Walmart 15.6% of net sales (FY2025); top five customers ~38%
+PEP,NASDAQ,PepsiCo,US,Lay's|Doritos|Cheetos|Tostitos|Gatorade|Quaker|Pepsi|Mountain Dew|SunChips|Smartfood|Siete|poppi|Bubly|PopCorners,yes,Walmart incl. Sam's 14% of net revenue (2025)
+HAIN,NASDAQ,Hain Celestial,US,Terra|Garden Veggie|Earth's Best|Celestial Seasonings|Sensible Portions|Ella's Kitchen,yes,"Walmart 13% of net sales (FY2026); distressed: stock ~$0.13 (Nov 2026), lenders did not extend debt due Dec 2026, Chapter 11 reported as possible"
+MZTI,NASDAQ,Marzetti (Lancaster Colony),US,Marzetti|New York Bakery|Sister Schubert's,yes,Walmart 18% of net sales (FY2026); also makes licensed restaurant dressings and sauces
+MKC,NYSE,McCormick,US,McCormick|French's|Frank's RedHot|Cholula|Lawry's|Old Bay|Thai Kitchen|Grill Mates,yes,Walmart 12% of net sales (FY2025); combining with Unilever Foods (pending)
+CL,NYSE,Colgate-Palmolive,US,Colgate|Palmolive|Hill's Science Diet|Hill's Prescription Diet|Softsoap|Irish Spring|Speed Stick|Tom's of Maine|EltaMD,yes,Walmart 11% of net sales (2025)
+SFD,NASDAQ,Smithfield Foods,US,Smithfield|Eckrich|Armour|Farmland|Kretschmar|Gwaltney|Nathan's Famous,yes,"Walmart incl. Sam's 12% of net sales (2024, IPO filing)"
+NKE,NYSE,Nike,US,Nike|Jordan|Converse,yes,Nike Direct (own stores and nike.com) is a large share of revenue; sells on Amazon again since 2025; Dick's is a major wholesale customer; nike.com collected by brandsites
+LULU,NASDAQ,lululemon athletica,US,lululemon,yes,Sells almost only through its own stores and shop.lululemon.com (collected by brandsites)
+BIRD,NASDAQ,Allbirds,US,Allbirds,no,"Renamed Smartbird, Inc. (Jun 2026) after selling the Allbirds footwear business for $39M; BIRD is now an AI-infrastructure company, so Allbirds sales no longer reflect it"
+LSF,NYSE American,Laird Superfood,US,Laird Superfood,yes,Large share online (own Shopify store and Amazon); Costco was 13% (2021)
+BRCC,NYSE,BRC (Black Rifle Coffee),US,Black Rifle Coffee,yes,Own Shopify store plus grocery and mass retail (Walmart)
+ZVIA,NYSE,Zevia,US,Zevia,yes,"Sold through grocery, club (Costco) and Amazon; own Shopify store"
+FIGS,NYSE,FIGS,US,FIGS,yes,Direct-to-consumer: almost all sales through wearfigs.com
+SBDS,OTC,Solo Brands,US,Solo Stove|Chubbies|Oru Kayak|ISLE,yes,Direct-to-consumer heavy (own Shopify stores); Costco partnership; moved to OTC
+MLKMF,OTC,Waldencast,US,Milk Makeup,yes,"Waldencast left Nasdaq Oct 2026 (now OTC: MLKMF, no longer files with the SEC; renaming to Milk Makeup plc). Milk Makeup sold mainly through Sephora, Ulta and milkmakeup.com"
+DECK,NYSE,Deckers Outdoor,US,HOKA|UGG|Teva,yes,Own-store DTC ~40%+ of sales; hoka.com / ugg.com reviews
+UAA,NYSE,Under Armour,US,Under Armour,yes,DTC (own stores + underarmour.com) ~40% of revenue; Dick's a major wholesale customer
+COLM,NASDAQ,Columbia Sportswear,US,Columbia|Sorel|Mountain Hardwear|prAna,yes,DTC ~half of sales
+VFC,NYSE,V.F. Corporation,US,The North Face|Vans|Timberland,yes,DTC ~45% of revenue
+LEVI,NYSE,Levi Strauss,US,Levi's,yes,DTC ~half of revenue (own stores + levi.com)
+GAP,NYSE,Gap Inc.,US,Old Navy|Gap|Banana Republic|Athleta,yes,Sells only through its own stores and websites
+ANF,NYSE,Abercrombie & Fitch,US,Abercrombie & Fitch|Hollister,yes,Own stores and websites only
+AEO,NYSE,American Eagle Outfitters,US,American Eagle|Aerie,yes,Own stores and ae.com; digital ~1/3 of sales
+URBN,NASDAQ,Urban Outfitters,US,Urban Outfitters|Anthropologie|Free People,yes,"Own stores and websites, plus Free People wholesale"
+VSXY,NYSE,Victoria's Secret,US,Victoria's Secret|PINK,yes,Own stores and victoriassecret.com. Ticker changed from VSCO to VSXY (NYSE) in 2026
+BBWI,NYSE,Bath & Body Works,US,Bath & Body Works,yes,Own stores and bathandbodyworks.com only
+ONON,NYSE,On Holding,CH,On Running,yes,"DTC ~40% of sales; brand searched as ""On Running"" (stores show brand ""On"")"
+BIRK,NYSE,Birkenstock,DE,Birkenstock,yes,DTC ~40% of revenue
+AS,NYSE,Amer Sports,FI,Arc'teryx|Salomon|Wilson,yes,Arc'teryx mostly DTC
+COOK,NYSE,Traeger,US,Traeger,yes,"Grills; Home Depot, Lowe's, Costco and traeger.com"
+GRMN,NYSE,Garmin,US,Garmin,yes,"Best Buy, Amazon and garmin.com"
+ATZ.TO,TSX,Aritzia,CA,Aritzia,yes,Canadian; own boutiques and aritzia.com only (eCommerce ~40%)
+WWW,NYSE,Wolverine World Wide,US,Merrell|Saucony|Sweaty Betty|Wolverine,yes,Wholesale plus own sites
+SHOO,NASDAQ,Steve Madden,US,Steve Madden,yes,"Wholesale (Nordstrom, Macy's) plus stevemadden.com"
+RL,NYSE,Ralph Lauren,US,Ralph Lauren|Polo Ralph Lauren,yes,DTC ~2/3 of revenue
+PVH,NYSE,PVH Corp.,US,Calvin Klein|Tommy Hilfiger,yes,Wholesale plus own stores and sites
+TPR,NYSE,Tapestry,US,Coach|Kate Spade,yes,DTC ~3/4 of revenue
+CPRI,NYSE,Capri Holdings,US,Michael Kors|Jimmy Choo,yes,DTC majority of revenue
+WRBY,NYSE,Warby Parker,US,Warby Parker,yes,Own stores and warbyparker.com only
+PTON,NASDAQ,Peloton,US,Peloton,yes,"Mostly onepeloton.com; also Amazon, Costco, Dick's"
+LOVE,NASDAQ,Lovesac,US,Lovesac,yes,Own showrooms and lovesac.com; also Costco and Best Buy
+WSM,NYSE,Williams-Sonoma,US,Pottery Barn|West Elm|Williams Sonoma,yes,Own stores and websites only; e-commerce ~2/3 of revenue
+BBW,NYSE,Build-A-Bear Workshop,US,Build-A-Bear,yes,Own stores and buildabear.com
+VRA,NASDAQ,Vera Bradley,US,Vera Bradley,yes,"Own stores and verabradley.com, plus wholesale"
+CURV,NYSE,Torrid,US,Torrid,yes,Own stores and torrid.com only
+PRPL,NASDAQ,Purple Innovation,US,Purple,yes,"Mattresses: purple.com, own showrooms, Mattress Firm, Costco"
+DLTH,NASDAQ,Duluth Holdings,US,Duluth Trading,yes,Own stores and duluthtrading.com only; heavy review volume
+LE,NASDAQ,Lands' End,US,Lands' End,yes,Mostly landsend.com; also Kohl's and Amazon
+JILL,NYSE,J.Jill,US,J.Jill,yes,Own stores and jjill.com only
+OXM,NYSE,Oxford Industries,US,Tommy Bahama|Lilly Pulitzer|Johnny Was,yes,DTC ~80% of sales
+SIG,NYSE,Signet Jewelers,US,Kay|Zales|Jared,yes,Own stores and sites; largest US diamond jeweler
+SGI,NYSE,Somnigroup International,US,Tempur-Pedic|Sealy|Stearns & Foster,yes,Formerly Tempur Sealy; owns Mattress Firm. Own sites plus Mattress Firm
+LZB,NYSE,La-Z-Boy,US,La-Z-Boy,yes,"Own furniture galleries and la-z-boy.com, plus dealers"
+ETD,NYSE,Ethan Allen,US,Ethan Allen,yes,Own design centers and ethanallen.com
+ARHS,NASDAQ,Arhaus,US,Arhaus,yes,Own showrooms and arhaus.com only
+WHR,NYSE,Whirlpool,US,Whirlpool|KitchenAid|Maytag,yes,Lowe's and Home Depot major customers (Lowe's ~10%+ historically); own sites have reviews
+GCO,NYSE,Genesco,US,Johnston & Murphy,yes,"Johnston & Murphy is own-brand (own stores and site); Journeys sells other brands, not tracked"
+RCKY,NASDAQ,Rocky Brands,US,Rocky|Durango|XTRATUF|Muck Boot,yes,Wholesale plus own sites
+FOSL,NASDAQ,Fossil Group,US,Fossil|Skagen,yes,"Watches; own stores, fossil.com and Amazon"
+MOV,NYSE,Movado Group,US,Movado|Olivia Burton,yes,Watches; wholesale plus movado.com
+JOUT,NASDAQ,Johnson Outdoors,US,Humminbird|Minn Kota|Old Town|Jetboil,yes,Fishing electronics and outdoor gear; Bass Pro and Amazon
+CLAR,NASDAQ,Clarus,US,Black Diamond|Rhino-Rack,yes,Climbing and outdoor gear
+PLCE,NASDAQ,The Children's Place,US,The Children's Place|Gymboree,yes,"Own stores and childrensplace.com; distressed (~$0.42, Nov 2026)"
+GIII,NASDAQ,G-III Apparel,US,DKNY|Karl Lagerfeld|Donna Karan,yes,"Mostly wholesale (Macy's), plus own sites"
+FTLF,NASDAQ,FitLife Brands,US,MusclePharm|Dr. Tobias|Irwin Naturals|iSatori|NDS Nutrition,yes,About 49% of 2025 sales through Amazon US (10-K); online 45% of revenue in Q2 2026. Added Nov 9 2026 (quote checked that day)
+AOUT,NASDAQ,American Outdoor Brands,US,Caldwell|BUBBA|Grilla Grills|MEAT! Your Maker|Frankford Arsenal|Wheeler|Crimson Trace|Hooyman|Schrade,yes,One e-commerce customer 18.3% of FY2026 net sales (10-K); e-commerce channel ~37% of sales. Added Nov 9 2026 (quote checked that day)
+ESCA,NASDAQ,Escalade,US,Goalrilla|Goaliath|Silverback|Bear Archery|STIGA|Onix|Accudart|Victory Tailgate,yes,Two customers ~19% and 11% of 2025 revenue (10-K; historically Amazon and Dick's). Added Nov 9 2026 (quote checked that day)
+ACU,NYSE American,Acme United,US,Westcott|First Aid Only|Camillus|Cuda|DMT|Spill Magic,yes,"Scissors and first-aid kits at Amazon, Walmart and Staples; customer shares not checked. Added Nov 9 2026 (quote checked that day)"
+JCTC,NASDAQ,Jewett-Cameron Trading,US,Lucky Dog|Adjust-A-Gate,yes,"Pet kennels and gate hardware at Home Depot, Amazon and Costco; customer shares not checked. Added Nov 9 2026 (quote checked that day)"
+OWLT,NYSE,Owlet,US,Owlet,yes,"Baby monitors: Amazon, Target, Walmart and owletcare.com; shares not checked. Added Nov 9 2026 (quote checked that day)"
+BARK,NYSE,BARK,US,BARK|BarkBox|Super Chewer,yes,"Mostly direct-to-consumer subscriptions; also Target, Amazon and Chewy. Added Nov 9 2026 (quote checked that day)"
+FNKO,NASDAQ,Funko,US,Funko|Loungefly,yes,"Collectibles: Amazon, Walmart, Target and funko.com; shares not checked. Added Nov 9 2026 (quote checked that day)"
+ODD,NASDAQ,Oddity Tech,US,IL MAKIAGE|SpoiledChild,yes,"Online-only beauty sold on its own sites (Israel-based, Nasdaq-listed); little third-party retail, so mostly brand-site data. Added Nov 9 2026 (quote checked that day)"
+AKA,NYSE,a.k.a. Brands,US,Princess Polly|Culture Kings|Petal & Pup|mnml,yes,Online-first fashion on its own (Shopify) stores. Added Nov 9 2026 (quote checked that day)
+RVLV,NYSE,Revolve Group,US,Revolve|Lovers and Friends|superdown,yes,Online retailer (revolve.com) with owned brands; the brand-site reader covers the whole site. Added Nov 9 2026 (quote checked that day)
+LVLU,NASDAQ,Lulu's Fashion Lounge,US,Lulus,yes,Online-only (lulus.com); heavy on-site review volume. Added Nov 9 2026 (quote checked that day)
+GROV,NYSE,Grove Collaborative,US,Grove Co.,yes,Direct-to-consumer household goods (grove.co); small cap (~$1). Added Nov 9 2026 (quote checked that day)
+BRLT,NASDAQ,Brilliant Earth,US,Brilliant Earth,yes,Jewelry sold on brilliantearth.com and own showrooms. Added Nov 9 2026 (quote checked that day)
+FLWS,NASDAQ,1-800-Flowers.com,US,1-800-Flowers|Harry & David|Cheryl's Cookies|The Popcorn Factory|Shari's Berries,yes,Own websites only. Added Nov 9 2026 (quote checked that day)
+CAL,NYSE,Caleres,US,Famous Footwear|Sam Edelman|Naturalizer|Vionic|Allen Edmonds|Dr. Scholl's Shoes,yes,Own stores and sites plus wholesale. Added Nov 9 2026 (quote checked that day)
+WEYS,NASDAQ,Weyco Group,US,Florsheim|Nunn Bush|Stacy Adams|BOGS,yes,Wholesale plus own sites. Added Nov 9 2026 (quote checked that day)
+CALY,NYSE,Callaway Golf,US,Callaway|Odyssey|TravisMathew|OGIO,yes,Formerly Topgolf Callaway (MODG no longer quotes; CALY does): confirm the ticker before trading on it. Added Nov 9 2026 (quote checked that day)
+GOLF,NYSE,Acushnet Holdings,US,Titleist|FootJoy|Scotty Cameron,yes,"Golf balls, clubs and shoes; wholesale plus own sites. Added Nov 9 2026 (quote checked that day)"
+TTC,NYSE,The Toro Company,US,Toro|Exmark,yes,Home Depot a major customer; share not checked. Added Nov 9 2026 (quote checked that day)
+GNRC,NYSE,Generac,US,Generac|ecobee,yes,"Home Depot, Lowe's and Amazon for portable/home standby; share not checked. Added Nov 9 2026 (quote checked that day)"
+TREX,NYSE,Trex,US,Trex,yes,Decking at Home Depot and Lowe's (sold through distributors). Added Nov 9 2026 (quote checked that day)
+RPM,NYSE,RPM International,US,Rust-Oleum|DAP|Zinsser|Varathane|Krud Kutter,yes,"Consumer segment sells mainly through Home Depot, Lowe's and Walmart; share not checked. Added Nov 9 2026 (quote checked that day)"
+SHW,NYSE,Sherwin-Williams,US,Valspar|Minwax|Krylon|Purdy|Thompson's WaterSeal|Cabot,yes,Consumer brands at Lowe's and others; most sales are through its own paint stores (no product reviews). Added Nov 9 2026 (quote checked that day)
+AOS,NYSE,A. O. Smith,US,A. O. Smith,yes,Water heaters at Lowe's; share not checked. Added Nov 9 2026 (quote checked that day)
+GFF,NYSE,Griffon,US,AMES|True Temper|ClosetMaid|Hunter Fan|Clopay,yes,Home Depot and Lowe's major customers; share not checked. Added Nov 9 2026 (quote checked that day)
+HLMN,NASDAQ,Hillman Solutions,US,Hillman,yes,Fasteners and hardware; Home Depot and Lowe's are its two largest customers; share not checked. Added Nov 9 2026 (quote checked that day)
+REZI,NYSE,Resideo Technologies,US,Honeywell Home|First Alert,yes,"Thermostats and smoke alarms at Home Depot, Lowe's and Amazon; share not checked. Added Nov 9 2026 (quote checked that day)"
+ALLE,NYSE,Allegion,US,Schlage,yes,"Locks at Home Depot, Lowe's and Amazon; residential is the smaller part of sales. Added Nov 9 2026 (quote checked that day)"
+MMM,NYSE,3M,US,Scotch|Post-it|Command|Filtrete|Scotch-Brite|Nexcare,yes,Consumer segment is roughly a fifth of sales. Added Nov 9 2026 (quote checked that day)
+WDFC,NASDAQ,WD-40 Company,US,WD-40|3-IN-ONE|Spot Shot|2000 Flushes,yes,"Hardware, auto and mass retail; share not checked. Added Nov 9 2026 (quote checked that day)"
+ODC,NYSE,Oil-Dri Corporation of America,US,Cat's Pride|Jonny Cat,yes,Cat litter; Walmart its largest customer; share not checked. Added Nov 9 2026 (quote checked that day)
+KO,NYSE,Coca-Cola,US,Coca-Cola|Sprite|Fanta|smartwater|vitaminwater|Minute Maid|Powerade|BodyArmor|fairlife|Topo Chico|Gold Peak,yes,Grocery reviews are a weak sales proxy for a company this size. Added Nov 9 2026 (quote checked that day)
+MDLZ,NASDAQ,Mondelez International,US,Oreo|Ritz|Chips Ahoy!|Triscuit|Wheat Thins|belVita|Sour Patch Kids|Swedish Fish|Clif Bar|Trident|Halls|Tate's Bake Shop,yes,Walmart a major customer; share not checked. Added Nov 9 2026 (quote checked that day)
+MNST,NASDAQ,Monster Beverage,US,Monster Energy|Reign|Bang Energy|NOS,yes,Sold through Coca-Cola bottlers; Amazon and Walmart reviews. Added Nov 9 2026 (quote checked that day)
+TSN,NYSE,Tyson Foods,US,Tyson|Jimmy Dean|Hillshire Farm|Ball Park|Aidells|Wright Brand,yes,Walmart its largest customer (about 18-19% in recent years); confirm in the latest 10-K. Added Nov 9 2026 (quote checked that day)
+UTZ,NYSE,Utz Brands,US,Utz|Zapp's|On The Border|Boulder Canyon|Golden Flake,yes,Grocery and mass; share not checked. Added Nov 9 2026 (quote checked that day)
+VITL,NASDAQ,Vital Farms,US,Vital Farms,yes,Eggs and butter at grocery; few reviews per product. Added Nov 9 2026 (quote checked that day)
+BYND,NASDAQ,Beyond Meat,US,Beyond Meat,yes,Grocery and food service. Added Nov 9 2026 (quote checked that day)
+FIZZ,NASDAQ,National Beverage,US,LaCroix|Shasta|Faygo|Rip It,yes,"Grocery, club and Amazon. Added Nov 9 2026 (quote checked that day)"
+PRMB,NYSE,Primo Brands,US,Poland Spring|Pure Life|Primo Water|Saratoga|Mountain Valley|Arrowhead|Deer Park|Ozarka|Zephyrhills|Ice Mountain,yes,"Bottled water; grocery, club and Amazon. Added Nov 9 2026 (quote checked that day)"
+JJSF,NASDAQ,J&J Snack Foods,US,SuperPretzel|Dippin' Dots|Luigi's,yes,Mostly food service; retail is the smaller part. Added Nov 9 2026 (quote checked that day)
+LWAY,NASDAQ,Lifeway Foods,US,Lifeway,yes,Kefir at grocery. Added Nov 9 2026 (quote checked that day)
+DORM,NASDAQ,Dorman Products,US,Dorman,yes,"Auto parts through AutoZone, Advance, O'Reilly and Amazon; large Amazon review base. Added Nov 9 2026 (quote checked that day)"
+HLLY,NYSE,Holley,US,Holley|Flowmaster|MSD|Simpson Racing,yes,Performance parts; holley.com direct sales plus Amazon and resellers. Added Nov 9 2026 (quote checked that day)
+ROOT.TO,TSX,Roots,CA,Roots,no,Taken private by Marquee Brands (deal closed Oct 26 2026); leaving the TSX
+GRGD.TO,TSX,Groupe Dynamite,CA,Garage|Dynamite,yes,Own stores and sites only. Added Nov 9 2026 (quote checked that day)
+KITS.TO,TSX,Kits Eyewear,CA,KITS,yes,Online eyewear (kits.com / kits.ca). Added Nov 9 2026 (quote checked that day)
+DTEA.V,TSXV,DAVIDsTEA,CA,DAVIDsTEA,yes,Mostly online (davidstea.com) plus grocery. Added Nov 9 2026 (quote checked that day)
+CTC.A.TO,TSX,Canadian Tire Corporation,CA,Mastercraft|MotoMaster|NOMA|Paderno|Vermont Castings|Sher-Wood,yes,Owned brands sold at canadiantire.ca (Yahoo symbol CTC-A.TO). Added Nov 9 2026 (quote checked that day)
+W,NYSE,Wayfair,US,Wayfair,yes,"Online furniture retailer; read as a brand site, a rotating sample of product pages per run (brand_site_pages_per_run). Not field-tested. Added Nov 9 2026 (quote checked that day)"
+UL,NYSE,Unilever (ADR),GB,Dove|Axe|Hellmann's|Knorr|Vaseline|Degree|TRESemmé|Nutrafol|Liquid I.V.|OLLY|Dermalogica|Paula's Choice|Dr. Squatch|SheaMoisture,yes,"Foreign company, US-listed ADR; US is one region of many, so US reviews track only part of sales. Added Nov 9 2026 (quote checked that day)"
+NSRGY,OTC,Nestlé (ADR),CH,Nescafé|Nespresso|Purina ONE|Purina Pro Plan|Fancy Feast|Friskies|Gerber|Coffee mate|Stouffer's|DiGiorno|Garden of Life|Vital Proteins|Nuun|Perrier|San Pellegrino,yes,"Foreign company, OTC ADR; global sales, US reviews track part. Added Nov 9 2026 (quote checked that day)"
+LRLCY,OTC,L'Oréal (ADR),FR,L'Oréal Paris|Maybelline|Garnier|NYX Professional Makeup|CeraVe|La Roche-Posay|Lancôme|Kiehl's|Urban Decay|IT Cosmetics|Redken|Kérastase|Essie|Vichy,yes,"Foreign company, OTC ADR; strong Ulta, Sephora, Target and Amazon review base. Added Nov 9 2026 (quote checked that day)"
+ADDYY,OTC,adidas (ADR),DE,adidas,yes,"Foreign company, OTC ADR. Added Nov 9 2026 (quote checked that day)"
+PUMSY,OTC,Puma (ADR),DE,PUMA,yes,"Foreign company, OTC ADR. Added Nov 9 2026 (quote checked that day)"
+SONY,NYSE,Sony Group (ADR),JP,Sony|PlayStation,yes,"Foreign company; games, music, film and sensors are most of its sales and sell on its own platforms, so retail reviews (headphones, TVs, cameras, consoles) cover a minor part. Treat as low confidence. Added Nov 9 2026 (quote checked that day)"
+HLN,NYSE,Haleon (ADR),GB,Sensodyne|Advil|Centrum|Tums|Emergen-C|Voltaren|Flonase|Excedrin|Theraflu|Robitussin|parodontax|Polident,yes,"Foreign company, US-listed ADR. Added Nov 9 2026 (quote checked that day)"
+RBGLY,OTC,Reckitt Benckiser (ADR),GB,Lysol|Finish|Mucinex|Durex|Enfamil|Clearasil|Veet|K-Y|Delsym|Airborne|Move Free|Neuriva,yes,"Foreign company, OTC ADR; brand list from memory, check against its current portfolio. Added Nov 9 2026 (quote checked that day)"
+HENKY,OTC,Henkel (ADR),DE,Persil|Dial|Schwarzkopf|got2b|Snuggle|Purex|Olaplex|Loctite,yes,"Foreign company, OTC ADR; bought Olaplex in Jul 2026. Added Nov 9 2026 (quote checked that day)"
+BDRFY,OTC,Beiersdorf (ADR),DE,Nivea|Eucerin|Aquaphor|Coppertone,yes,"Foreign company, OTC ADR. Added Nov 9 2026 (quote checked that day)"
+TTNDY,OTC,Techtronic Industries (ADR),HK,Milwaukee|RYOBI|Hoover|Dirt Devil|Oreck|HART,yes,"Foreign company, OTC ADR; Home Depot is its largest customer (RYOBI is sold there exclusively). Added Nov 9 2026 (quote checked that day)"
+ESLOY,OTC,EssilorLuxottica (ADR),FR,Ray-Ban|Oakley|Costa|Persol,yes,"Foreign company, OTC ADR; lenses and own stores are most of sales. Added Nov 9 2026 (quote checked that day)"
+PHG,NYSE,Philips (ADR),NL,Philips Sonicare|Philips Norelco|Philips Avent,yes,Foreign company; personal health is the smaller part of sales (medical equipment is the rest). Added Nov 9 2026 (quote checked that day)
+NTDOY,OTC,Nintendo (ADR),JP,Nintendo,yes,"Foreign company, OTC ADR; a growing share of games sells in its own eShop, so retail reviews mostly track hardware. Added Nov 9 2026 (quote checked that day)"
+LNVGY,OTC,Lenovo (ADR),HK,Lenovo|ThinkPad|Motorola,yes,"Foreign company, OTC ADR; Best Buy and Amazon reviews. Added Nov 9 2026 (quote checked that day)"
+ELUXY,OTC,Electrolux (ADR),SE,Frigidaire|Electrolux,yes,"Foreign company, OTC ADR; Lowe's and Home Depot. Added Nov 9 2026 (quote checked that day)"
+DANOY,OTC,Danone (ADR),FR,Dannon|Oikos|Activia|Silk|International Delight|Two Good|evian|So Delicious|Happy Baby,yes,"Foreign company, OTC ADR; grocery reviews are a weak proxy. Added Nov 9 2026 (quote checked that day)"
+KAOOY,OTC,Kao (ADR),JP,Jergens|Bioré|John Frieda|Curél|Oribe,yes,"Foreign company, OTC ADR; most sales are in Japan. Added Nov 9 2026 (quote checked that day)"
+SSDOY,OTC,Shiseido (ADR),JP,Shiseido|NARS|Drunk Elephant|Clé de Peau Beauté,yes,"Foreign company, OTC ADR; Sephora and Ulta reviews. Added Nov 9 2026 (quote checked that day)"
+FRCOY,OTC,Fast Retailing (ADR),JP,UNIQLO,yes,"Foreign company, OTC ADR; own stores and uniqlo.com only, most sales in Asia. Added Nov 9 2026 (quote checked that day)"
+ASCCY,OTC,ASICS (ADR),JP,ASICS|Onitsuka Tiger,yes,"Foreign company, OTC ADR. Added Nov 9 2026 (quote checked that day)"
+PCRHY,OTC,Panasonic Holdings (ADR),JP,Panasonic|Technics|Lumix,yes,"Foreign company, OTC ADR; consumer products are a minor part of sales. Added Nov 9 2026 (quote checked that day)"
+OTLY,NASDAQ,Oatly Group (ADR),SE,Oatly,yes,"Foreign company, Nasdaq ADR. Added Nov 9 2026 (quote checked that day)"
+OFRM,NYSE,Once Upon a Farm,US,Once Upon a Farm,yes,"Organic baby/kids food; IPO 2026. S-1: mass customers incl. Walmart and Target, plus Costco"
+REF,NYSE,Reformation,US,Reformation,yes,Womenswear; IPO Jul 30 2026. Mostly own stores and thereformation.com
+PRGO,NYSE,Perrigo,US,Mederma|Opill|Good Start,yes,"Consumer self-care. Walmart historically its largest customer; top 10 customers 47% of sales (2025). Mostly store brands, which are not tracked"
+BLCO,NYSE,Bausch + Lomb,CA,Lumify|PreserVision|Biotrue|Ocuvite,yes,"Consumer eye care brands sold at Walmart, Amazon, Target and drugstores (consumer is about a quarter of revenue)"
+SSD,NYSE,Simpson Manufacturing,US,Simpson Strong-Tie,yes,The Home Depot is its largest customer (home centers a major channel)
+JELD,NYSE,JELD-WEN,US,JELD-WEN,yes,"Doors and windows; The Home Depot and Lowe's are major home-center customers. Distressed (~$0.94, Nov 2026)"
+MBC,NYSE,MasterBrand,US,Aristokraft|Shenandoah Cabinetry,yes,"Cabinets; Lowe's about 20% of net sales (2022), The Home Depot also large. Merged with American Woodmark"
+IPAR,NASDAQ,Interparfums,US,Montblanc|Lacoste|Ferragamo|Roberto Cavalli,yes,"Fragrance; Sephora, Ulta and department stores (its other licensed names overlap brands already tracked for TPR, CPRI, ANF, GIII)"
+MAMA,NASDAQ,Mama's Creations,US,MamaMancini's,yes,Prepared foods; a few grocers and clubs (Costco among the largest) make up most of sales
+MKTAY,OTC,Makita,JP,Makita,yes,Power tools; The Home Depot a key US channel (ADR)
+BOF,NASDAQ,BranchOut Food,US,BranchOut,yes,Dehydrated fruit snacks; Costco and Walmart are its largest customers

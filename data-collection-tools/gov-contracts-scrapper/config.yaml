@@ -1,0 +1,265 @@
+# gov-contracts-scrapper configuration
+# Edit this file, then run:  run.bat us   (or schedule.bat to run automatically)
+#
+# Secrets (SEC contact, Alpaca keys, SAM.gov key) live in the .env file, not here.
+# This tool only collects data. It never analyses, signals or places orders.
+
+storage:
+  # Where collected data goes. Default: the shared data folder for all data-collection tools,
+  #   <repo>\data\gov-contracts-scrapper\
+  #     raw\          collected tables (awards, companies, SEC)
+  #     cache\        raw downloads and progress
+  #     chart-data\   Alpaca minute bars, daily bars and quotes
+  #     exports\      CSV + Parquet exports for analysis
+  #     reports\      the reports (see reports_dir below)
+  # A relative path is relative to this project folder. It can be an external drive,
+  # e.g.  E:\gov-contracts-data   After changing it to another drive, run once:  run.bat init-data
+  # If the folder (or its marker file .gov-contracts-data) is missing, every command stops
+  # without writing anything, so an unplugged drive can never cause a mess.
+  # DATA_DIR in the .env file overrides this.
+  data_dir: ../../data/gov-contracts-scrapper
+  # Where reports are written, next to the data:
+  #   <repo>\data\gov-contracts-scrapper\reports\us\...      (U.S. reports)
+  #   <repo>\data\gov-contracts-scrapper\reports\canada\...  (Canadian reports)
+  # A relative path is relative to this project folder. REPORTS_DIR in .env overrides this.
+  reports_dir: ../../data/gov-contracts-scrapper/reports
+  # Optional: the drive's serial number (run.bat status prints it). When set, the tool
+  # refuses to write if a different drive got the same letter.
+  volume_serial: ""
+
+backfill:
+  # Awards are collected back to this date.
+  start_date: "2019-01-01"
+
+schedule:
+  # run.bat compact runs inside the daily task once every N days.
+  compact_every_days: 7
+  # Re-download the SEC and TMX company lists when older than this many days.
+  universe_refresh_days: 30
+
+fetch:
+  # After a site blocks this computer (HTTP 403), leave it alone for this long, across
+  # runs. The war.gov prototype saw blocks last over an hour.
+  block_cooldown_minutes: 90
+  # A site that fails this many requests in a row is skipped for the rest of that run, so
+  # an outage or no internet does not stall the daily task (the next run tries again).
+  # Each request has already been retried before it counts.
+  max_no_answer: 2              # no answer at all (no internet, site down, timeouts)
+  max_consecutive_failures: 5   # answered, but with a server error (HTTP 5xx)
+  # Browser used for hosts with  engine: camoufox  (same engine as retail-scrapper).
+  # Camoufox is tried first; if it cannot launch, Playwright's browser below takes over;
+  # if neither can start, plain requests are used and the log says so.
+  browser: camoufox           # camoufox | firefox | chromium
+  browser_fallback: firefox   # firefox | chromium
+  browser_profile: scrapping  # kept in <data folder>\profiles\
+  browser_tabs: 2
+  humanize: true
+  headless: true              # false = show the browser window
+  # Used for any host not listed under hosts.
+  default:
+    delay_seconds: 1.0        # wait between two requests to the same host
+    jitter_seconds: 0.2       # plus a random extra up to this
+    max_retries: 3            # for 429, 5xx and timeouts, with a growing wait
+    timeout_seconds: 60
+    stop_on_403: false
+    user_agent: tool          # tool = "gov-contracts-scrapper/x.y (name email)" | browser | sec
+    engine: requests          # requests (APIs, files) | camoufox (web pages, see browser above)
+    # Adaptive pacing (the method retail-scrapper uses to find each site's ceiling):
+    # the wait shrinks by `speedup` after every clean response, down to min_delay_seconds,
+    # and doubles after a refusal (403 block, 429, 503). The wait in use at the first
+    # refusal x 1.15 becomes a floor that later speedups never go below. What is learned
+    # is kept in <data folder>\cache\pacing.json and shown by  run.bat status.
+    adaptive: false
+    min_delay_seconds: 0.25
+    max_delay_seconds: 120
+    speedup: 0.93
+  # Per-site rules, matched by the end of the host name.
+  hosts:
+    war.gov:
+      # Behind Akamai. In the prototype 6 parallel requests got the IP blocked for over an
+      # hour; ~1.5 requests/s fetched 850 articles with zero errors.
+      # Starts at 1.2 s and speeds up 3% per clean page until war.gov refuses once. That
+      # one refusal costs a block of an hour or more (fetch.block_cooldown_minutes), after
+      # which the tool stays 15% slower than the rate that failed, for good. To probe
+      # again, delete war.gov's entry from pacing.json. Set adaptive: false to stay at
+      # delay_seconds and never probe.
+      engine: camoufox
+      delay_seconds: 1.2
+      jitter_seconds: 0.3
+      adaptive: true
+      min_delay_seconds: 0.15
+      speedup: 0.97
+      # Weekdays 14:30 to 18:45 ET the wait never drops below delay_seconds, so probing
+      # can never cause a block just before the 5 p.m. list (live mode needs the site).
+      probe_blackout: ["14:30", "18:45"]
+      max_retries: 1
+      stop_on_403: true       # first 403 ends all war.gov traffic for the run
+      user_agent: browser
+    defense.gov:
+      engine: camoufox
+      delay_seconds: 1.2
+      jitter_seconds: 0.3
+      max_retries: 1
+      stop_on_403: true
+      user_agent: browser
+    web.archive.org:
+      # Internet Archive: only a fallback for articles war.gov will not serve.
+      delay_seconds: 4.0
+      jitter_seconds: 1.0
+      max_retries: 2
+      timeout_seconds: 90
+      stop_on_403: true
+    api.usaspending.gov:
+      # No published limit: start at 1 request/s and let adaptive pacing find it (429s).
+      delay_seconds: 1.0
+      adaptive: true
+      min_delay_seconds: 0.2
+      max_retries: 4
+      timeout_seconds: 120
+    sec.gov:
+      # SEC publishes its limit (10 requests/s) and blocks for 10 minutes above it, so
+      # there is nothing to probe: fixed at 5 requests/s.
+      delay_seconds: 0.2
+      jitter_seconds: 0.05
+      user_agent: sec
+    data.alpaca.markets:
+      # Alpaca publishes its limit in response headers, so no probing: 180 requests/min
+      # is ~0.34 s apart, and the limit headers are obeyed.
+      delay_seconds: 0.34
+      jitter_seconds: 0.0
+      max_retries: 5
+    api.sam.gov:
+      delay_seconds: 2.0
+      max_retries: 2
+    open.canada.ca:
+      delay_seconds: 2.0
+      timeout_seconds: 300
+    canadabuys.canada.ca:
+      delay_seconds: 2.0
+      timeout_seconds: 600
+    tsx.com:
+      delay_seconds: 2.0
+      user_agent: browser
+    query2.finance.yahoo.com:
+      delay_seconds: 1.5
+      user_agent: browser
+
+# ---------------------------------------------------------------------------
+# U.S. sources
+# ---------------------------------------------------------------------------
+dow:
+  # Department of War daily contract list (awards of $7.5M and up, posted ~5 p.m. ET).
+  enabled: true
+  max_minutes: 40             # time box per run for the backfill of old lists
+  # Live watcher (run.bat live / schedule.bat live), Eastern time.
+  live_start: "16:55"
+  live_end: "18:30"
+  live_poll_seconds: [90, 120]   # one single request to listing page 1, this far apart
+  # Windows notification when a matched award's effective amount is at least this (0 = off).
+  toast_min_amount: 0
+  # Use the Internet Archive for articles war.gov will not serve.
+  wayback_fallback: true
+
+usaspending:
+  enabled: true
+  max_minutes: 45
+  # contracts = A,B,C,D   idvs = IDV_*   grants = 02,03,04,05 (incl. cooperative agreements)
+  # Add direct_payments or loans only if wanted.
+  award_groups: [contracts, idvs, grants]
+  # Each daily run re-reads records modified since the last run minus this overlap.
+  overlap_days: 7
+  # Awards with a transaction of at least this amount also get one extra request for the
+  # parent recipient, total obligation and potential value (table us_usaspending_awards).
+  # -1 turns this off.
+  enrich_min_amount: 1000000
+
+sam:
+  # Optional. Off unless SAM_API_KEY is set in .env.
+  enabled: true
+  max_minutes: 10
+  # A free personal key allows only a small number of requests per day.
+  requests_per_day: 8
+
+# ---------------------------------------------------------------------------
+# Canada
+# ---------------------------------------------------------------------------
+canada:
+  enabled: true
+  max_minutes: 45
+  sources: [canadabuys_awards, contract_history, proactive_contracts, grants]
+  # How often each source's files are checked again (days). The site is asked whether its
+  # copy is newer first, so an unchanged file is not downloaded. proactive_contracts is
+  # about 650 MB and grants about 2.5 GB per download.
+  refresh_days:
+    canadabuys_awards: 0      # every run (the current fiscal-year file changes every morning)
+    contract_history: 1
+    proactive_contracts: 7
+    grants: 14
+
+# ---------------------------------------------------------------------------
+# Matching recipients to public companies
+# ---------------------------------------------------------------------------
+matching:
+  # Unmatched recipients are only ever SUGGESTED (reports\us\unmatched\ and reports\canada\unmatched\unmatched_recipients.md).
+  # Approve one by adding a line to reference\contractor_map.csv, then: run.bat rematch
+  suggestions_per_report: 150
+  min_fuzzy_score: 88
+
+# ---------------------------------------------------------------------------
+# SEC EDGAR
+# ---------------------------------------------------------------------------
+sec:
+  enabled: true
+  max_minutes: 20
+  # A company's filing index is re-read at most this often; share counts change quarterly.
+  filings_refresh_days: 1
+  shares_refresh_days: 7
+  # true = also download the text of 8-Ks filed within 3 trading days of an award.
+  download_8k_text: false
+  # Read Exhibit 21 (list of subsidiaries) of each company's latest 10-K into
+  # reference\subsidiaries.csv, used ONLY to suggest candidates in the unmatched-recipients
+  # reports. Nothing is added to contractor_map.csv automatically.
+  subsidiaries: false
+  # For companies with no share count at SEC, try Yahoo Finance (unofficial, may stop working).
+  yahoo_shares_fallback: false
+
+# ---------------------------------------------------------------------------
+# Prices (Alpaca market data; this tool never places orders)
+# ---------------------------------------------------------------------------
+prices:
+  enabled: true
+  max_minutes: 60             # per run inside the daily task
+  overnight_max_minutes: 360  # for schedule.bat prices (00:30 to 06:30)
+  # ASK BEFORE RAISING: everything under data\prices must stay below this.
+  max_disk_gb: 200
+  # USAspending awards at or above this amount put a ticker on the price list.
+  usaspending_min_amount: 10000000
+  benchmarks: [IWM, SPY, QQQ, ITA, XAR]
+  bars_start: "2019-01-02"
+  daily_start: "2018-01-01"
+  # Comparison days per event (each with its next trading day), at least this many
+  # trading days away from any of the ticker's events.
+  control_days_per_event: 5
+  control_min_distance_days: 7
+  control_seed: 20190101
+  # Tick trades: every individual trade print (price, size, exchange, conditions), view
+  # price_trades. Quotes show what could be traded; trades show what was. Needed to measure
+  # real volume and the first trade after an announcement.
+  collect_trades: true
+  # Which days get trades: event, event_next, control, control_next. Comparison days are
+  # left out by default to save space; add them for a like-for-like volume comparison.
+  trades_roles: [event, event_next]
+  # No quote or trade ticks for these tickers (they still get daily and 1-minute bars).
+  # Empty: large companies are not in reference\contractor_map.csv, so they are never collected.
+  quotes_skip_tickers: []
+  zstd_level_bars: 9
+  zstd_level_quotes: 12
+
+# ---------------------------------------------------------------------------
+# Local MCP server (lets Claude query the collected data)
+# ---------------------------------------------------------------------------
+mcp:
+  max_rows: 2000
+  query_timeout_seconds: 60
+  max_output_kb: 200
+  analysis_timeout_minutes: 10
